@@ -32,7 +32,7 @@ Hoog Law advises Colorado businesses on compliance with Colorado SB 26-189, sign
 - **Deployer obligations:** clear and conspicuous pre-use notice; post-adverse-outcome notice within 30 days; record retention for at least 3 years.
 - **Consumer rights:** correction of factually incorrect or materially inaccurate personal data, and meaningful human review and reconsideration when commercially reasonable.
 - **Enforcement:** Colorado Attorney General only, as a deceptive trade practice under the Colorado Consumer Protection Act. No private right of action. 60-day opportunity to cure, which sunsets January 1, 2030, and does not apply to knowing or repeated violations.
-- **Rulemaking:** the Colorado Department of Law filed proposed rules, 4 CCR 904-6, covering both SB 26-189 and the Chatbot Safety Act (HB 26-1263), with the Secretary of State on August 11, 2026. Fourteen rules. Written comment is open through October 26, 2026, when a hearing is held; comment received by September 4, 2026 is considered for a revised draft expected September 23. The rules are scheduled to take effect January 1, 2027 alongside the statutes. The proposed rules do NOT define "materially influence," the term that decides coverage; the notice of hearing sets out two competing standards and asks which to adopt. The rules also add obligations the statute alone does not state, notably the required content of an adverse outcome notice (Rule 6) and the reviewer independence, training, and recordkeeping that meaningful human review requires (Rule 7.7).
+- **Rules:** the Attorney General adopted final rules, 4 CCR 904-6, covering both SB 26-189 and the Chatbot Safety Act (HB 26-1263), on November 19, 2026. They take effect 20 days after publication in the Colorado Register. A stipulated federal court order in X.AI LLC v. Weiser limits when the Attorney General can bring an enforcement action. Summary of what changed: https://hooglaw.com/ai-compliance/colorado-final-ai-rules-adopted.html
 - Compliance obligations run to the business deploying the tool, not only the vendor that built it. Using off-the-shelf software does not shift the obligation.
 
 **Federal action has not preempted SB 26-189.** An executive order signed December 11, 2025 directed the Department of Justice to establish an AI Litigation Task Force to challenge state AI laws, naming Colorado's SB 24-205 specifically. That produced the xAI constitutional challenge (filed April 9, 2026), DOJ intervention (April 24), and a stay of the earlier statute (April 27), which is what prompted the Colorado legislature to rewrite it. An executive order cannot preempt state law on its own; preemption requires congressional action. The Great American AI Act, released June 2026 as a discussion draft and not yet introduced, would pause state laws specifically regulating AI model *development* for three years and as drafted does not reach laws regulating *use or deployment*. SB 26-189 regulates deployment.
@@ -67,6 +67,7 @@ Hoog Law advises Colorado businesses on compliance with Colorado SB 26-189, sign
 
 ## Business Law Practice Pages
 
+- [Business & Corporate Law (overview)](https://hooglaw.com/practice/business-law-attorney-longmont.html)
 - [AI Governance & Compliance](https://hooglaw.com/practice/ai-governance-compliance-longmont.html)
 - [SB 26-189 Compliance Checklist](https://hooglaw.com/practice/sb-26-189-compliance-checklist.html)
 - [LLC Formation](https://hooglaw.com/practice/llc-formation-attorney-longmont.html)
@@ -77,6 +78,7 @@ Hoog Law advises Colorado businesses on compliance with Colorado SB 26-189, sign
 
 ## Estate Planning Practice Pages
 
+- [Estate Planning & Trusts (overview)](https://hooglaw.com/practice/estate-planning-attorney-longmont.html)
 - [Wills](https://hooglaw.com/practice/wills-attorney-longmont.html)
 - [Revocable Living Trusts](https://hooglaw.com/practice/trust-attorney-longmont.html)
 - [Powers of Attorney](https://hooglaw.com/practice/power-of-attorney-longmont.html)
