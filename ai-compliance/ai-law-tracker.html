@@ -1005,6 +1005,16 @@
 .hbtn.gold{background:var(--gold);border-color:var(--gold);color:var(--navy)}
 .hbtn:hover{background:#fff;color:var(--navy)}
 .trk-wrap{padding:2.2rem 0 4rem;background:var(--off-white)}
+:root{--navh:96px;--jbh:52px}
+.jumpbar{position:sticky;top:var(--navh);z-index:90;background:var(--navy);border-bottom:3px solid var(--gold);box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.jb-inner{display:flex;gap:.5rem;align-items:center;padding-top:.55rem;padding-bottom:.55rem;overflow-x:auto;scrollbar-width:none}
+.jb-inner::-webkit-scrollbar{display:none}
+.jb{flex:0 0 auto;font-size:.72rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:#fff;padding:.5rem .8rem;border:1px solid rgba(255,255,255,.45);border-radius:4px;white-space:nowrap}
+.jb:hover,.jb.on{background:#fff;color:var(--navy)}
+.jb.gold{background:var(--gold);border-color:var(--gold);color:var(--navy)}
+.jb.gold:hover{background:#fff;border-color:#fff}
+.jb.top{margin-left:auto;border-color:transparent;color:var(--gold)}
+#top,#whats-new,#coming-up,#search,#pending,#changes,#notes,#subscribe,.trk,.side .box{scroll-margin-top:calc(var(--navh) + var(--jbh) + 14px)}
 .trk-grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:2rem;align-items:start}
 .wn{background:#fff;border:1px solid #E3E7F2;border-left:4px solid var(--gold);border-radius:var(--radius-lg);padding:1.1rem 1.3rem;margin-bottom:1.4rem;scroll-margin-top:110px}
 .wn h2,.sec h2{font-size:1.1rem;margin-bottom:.6rem}
@@ -1122,20 +1132,26 @@
   </div>
 </nav>
 
-<section class="trk-hero">
+<section class="trk-hero" id="top">
   <div class="container">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/ai-compliance/">AI Compliance</a> <span aria-hidden="true">&rsaquo;</span> AI Law Tracker</nav>
     <h1>AI Law Tracker<span class="h1sub">Colorado, Federal and State AI Laws</span></h1>
     <p class="upd">Updated Dec 1, 2026 &middot; 49 laws, rules, orders and cases &middot; 45 pending bills</p>
     <p>AI laws, rules, executive orders, court cases and pending bills that affect Colorado businesses: Colorado, federal, and six states where many of them hire and sell (California, Connecticut, Illinois, New York, Texas, Utah). Every entry links to the official text and shows the clause that sets its effective date and the date we last checked it.</p>
-    <div class="hero-btns">
-      <a class="hbtn gold" href="#whats-new">What's new</a>
-      <a class="hbtn" href="#pending">Pending bills</a>
-      <a class="hbtn" href="#subscribe">Subscribe</a>
-      <a class="hbtn" href="/ai-compliance/data/ai-law-tracker.xlsx" download="ai-law-tracker.xlsx">Download (Excel)</a>
-    </div>
   </div>
 </section>
+
+<nav class="jumpbar" id="jumpbar" aria-label="Tracker sections">
+  <div class="container jb-inner">
+    <a class="jb gold" href="#whats-new">What's new</a>
+    <a class="jb" href="#coming-up">Coming up</a>
+    <a class="jb" href="#search">Search &amp; filter</a>
+    <a class="jb" href="#pending">Pending bills</a>
+    <a class="jb" href="#subscribe">Subscribe</a>
+    <a class="jb" href="/ai-compliance/data/ai-law-tracker.xlsx" download="ai-law-tracker.xlsx">Download (Excel)</a>
+    <a class="jb top" href="#top" aria-label="Back to top">Top &uarr;</a>
+  </div>
+</nav>
 
 <section class="trk-wrap">
   <div class="container">
@@ -1149,7 +1165,7 @@
           <ul><li><span class="d">Dec 1, 2026</span><span class="ct">Tracker</span><span class="tx">AI Law Tracker launched with 49 laws, rules, orders and cases.</span></li><li><span class="d">Nov 24, 2026</span><span class="ct">Development</span><span class="tx">New York bans toys with built-in AI companions (S9408-A signed); takes effect February 22, 2027.</span> <a href="#ny-s9408a">View</a> &middot; <a href="https://legislation.nysenate.gov/pdf/bills/2025/S9408A" target="_blank" rel="noopener">Source</a></li><li><span class="d">Nov 19, 2026</span><span class="ct">Development</span><span class="tx">Colorado Attorney General adopts the ADMT and Chatbot Safety Act rules (4 CCR 904-6); final 20 days after publication.</span> <a href="#co-4ccr904-6">View</a> &middot; <a href="https://coag.gov/ai/" target="_blank" rel="noopener">Source</a></li><li><span class="d">Oct 28, 2026</span><span class="ct">Development</span><span class="tx">New York limits unsafe AI companion features for minors (S9051-B signed); takes effect January 1, 2027.</span> <a href="#ny-s9051b">View</a> &middot; <a href="https://legislation.nysenate.gov/pdf/bills/2025/S9051B" target="_blank" rel="noopener">Source</a></li><li><span class="d">Oct 13, 2026</span><span class="ct">Development</span><span class="tx">DOJ creates a Super Intelligence Task Force and merges its AI Litigation Task Force into it.</span> <a href="#us-doj-super-intelligence-task-force">View</a> &middot; <a href="https://www.justice.gov/opa/media/1470291/dl?inline=" target="_blank" rel="noopener">Source</a></li><li><span class="d">Sep 30, 2026</span><span class="ct">Development</span><span class="tx">California limits employer use of automated decision systems for discipline and termination (SB 947 signed); operative July 1, 2027.</span> <a href="#ca-sb947">View</a> &middot; <a href="https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202520260SB947" target="_blank" rel="noopener">Source</a></li><li><span class="d">Sep 30, 2026</span><span class="ct">Development</span><span class="tx">California requires layoff notices to disclose AI-driven job losses (SB 951 signed); effective January 1, 2027.</span> <a href="#ca-sb951">View</a> &middot; <a href="https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202520260SB951" target="_blank" rel="noopener">Source</a></li><li><span class="d">Sep 30, 2026</span><span class="ct">Development</span><span class="tx">California bars AI workplace surveillance that reads employees&#x27; emotions or collects neural data (AB 1883 signed); effective January 1, 2027.</span> <a href="#ca-ab1883">View</a> &middot; <a href="https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202520260AB1883" target="_blank" rel="noopener">Source</a></li></ul>
           <p class="more"><a href="#changes">See all changes</a></p>
         </div>
-        <div class="trk-tools" role="search">
+        <div class="trk-tools" role="search" id="search">
           <input id="q" type="search" placeholder="Search bills, citations, topics" aria-label="Search the tracker">
           <select id="fj" aria-label="Jurisdiction"><option value="">All jurisdictions</option><option value="CA">California</option><option value="CO">Colorado</option><option value="CT">Connecticut</option><option value="IL">Illinois</option><option value="NY">New York</option><option value="TX">Texas</option><option value="US">Federal</option><option value="UT">Utah</option></select>
           <select id="ft" aria-label="Type"><option value="">All types</option><option value="bill">Pending bill</option><option value="executive-order">Executive order</option><option value="guidance">Agency guidance</option><option value="litigation">Litigation</option><option value="regulation">Regulation</option><option value="statute">Statute</option></select>
@@ -2336,6 +2352,16 @@
       [].forEach.call(document.querySelectorAll('.seg button'),function(o){o.classList.remove('on');o.setAttribute('aria-pressed','false');});
       b.classList.add('on');b.setAttribute('aria-pressed','true');sortKey=b.dataset.sort;sort();});
   });
+  var nav=document.getElementById('site-nav'),jbar=document.getElementById('jumpbar');
+  function sizes(){var r=document.documentElement.style;
+    if(nav)r.setProperty('--navh',nav.getBoundingClientRect().height+'px');
+    if(jbar)r.setProperty('--jbh',jbar.getBoundingClientRect().height+'px');}
+  sizes();window.addEventListener('resize',sizes);window.addEventListener('scroll',sizes,{passive:true});
+  var jlinks=[].slice.call(document.querySelectorAll('.jb[href^="#"]:not(.top)'));
+  function mark(){var y=(parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--navh'))||96)+70,cur=null;
+    jlinks.forEach(function(a){var el=document.querySelector(a.getAttribute('href'));if(el&&el.getBoundingClientRect().top<=y)cur=a;});
+    jlinks.forEach(function(a){a.classList.toggle('on',a===cur&&!a.classList.contains('gold'));});}
+  window.addEventListener('scroll',mark,{passive:true});mark();
   var cb=document.getElementById('copyfeed');
   if(cb){cb.addEventListener('click',function(){var i=document.getElementById('feedurl');i.select();
     (navigator.clipboard?navigator.clipboard.writeText(i.value):Promise.reject()).then(function(){cb.textContent='Copied';},
