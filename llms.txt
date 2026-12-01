@@ -40,6 +40,7 @@ Hoog Law advises Colorado businesses on compliance with Colorado SB 26-189, sign
 **Pages:**
 
 - [Colorado AI Compliance hub](https://hooglaw.com/ai-compliance/): main entry point, with the coverage test, obligations, regulatory timeline, and all AI resources
+- [AI Law Tracker](https://hooglaw.com/ai-compliance/ai-law-tracker.html): Colorado, federal, California, Connecticut, Illinois, New York, Texas and Utah AI laws, regulations, executive actions, court cases and pending bills, each with official-source links, effective dates and a last-verified date; updated weekly. Data: https://hooglaw.com/ai-compliance/data/ai-law-tracker.json Feed: https://hooglaw.com/ai-compliance/ai-law-tracker.xml
 - [AI Governance & Compliance](https://hooglaw.com/practice/ai-governance-compliance-longmont.html): service overview, who is covered, what the law requires, and where federal action stands
 - [SB 26-189 Compliance Checklist: Does Colorado's AI Law Apply to You?](https://hooglaw.com/practice/sb-26-189-compliance-checklist.html): step-by-step decision tree for determining whether Colorado AI law applies to your business
 - [Does Colorado's AI Law Apply to My Small Business?](https://hooglaw.com/ai-compliance/does-colorado-ai-law-apply-small-business.html): the coverage test explained, why there is no size exemption, and the software small businesses overlook

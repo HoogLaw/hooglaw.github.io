@@ -1,0 +1,4391 @@
+{
+ "name": "AI Law Tracker",
+ "publisher": "Hoog Law, LLC",
+ "url": "https://hooglaw.com/ai-compliance/ai-law-tracker.html",
+ "as_of": "2026-12-01",
+ "about": "This tracker follows AI laws, rules, executive actions, court cases and pending bills in Colorado, at the federal level, and in California, Connecticut, Illinois, New York, Texas and Utah: the jurisdictions most active on AI and most relevant to Colorado businesses. It is not a complete list of every AI-related law. We plan to add more states over time, so check back.",
+ "notes": [
+  "General information only. This tracker is general information about the law. It is not legal advice and is not a substitute for advice about your situation. Reading this page, downloading the data, or subscribing to updates does not create an attorney-client relationship with Hoog Law or Michael Hoog. An attorney-client relationship is formed only by a signed engagement agreement.",
+  "Licensed in Colorado. Michael Hoog is licensed to practice law in Colorado. Information about other states' laws is provided for general awareness. If you need advice about another state's law, consult a lawyer licensed in that state. If you would like a referral, contact Hoog Law; we may be able to put you in touch with a lawyer who handles these matters there.",
+  "Verify before relying. Each entry shows the date we last checked it against the official sources. Laws, rules, effective dates and court orders change, and errors are possible. The official text controls. Verify any information against the linked primary sources before relying on it.",
+  "Summaries and labels are simplified. Descriptions, \"Applies to\" tags, topics and enforcement indicators are general aids, not conclusions about whether a law applies to any particular person or business. \"Not stated\" means the law itself does not address the point. Other laws, such as general consumer protection or anti-discrimination laws, may still apply.",
+  "Pending bills. Bill status comes from the legislatures and LegiScan and may lag behind official records. Bills change, stall and fail. Listing a bill is not a prediction that it will pass.",
+  "How this tracker is maintained. We use automated monitoring and AI-assisted research to find and check changes, with attorney review of entries before they are published.",
+  "Links and data. Links to official and third-party sites are provided for convenience. We do not control those sites. The downloadable data is provided as is, without warranty. If you use it, please credit Hoog Law and link to this page. Bill status monitoring by LegiScan (CC BY 4.0).",
+  "Attorney advertising."
+ ],
+ "entries": [
+  {
+   "id": "co-sb26-189",
+   "jurisdiction": "CO",
+   "level": "state",
+   "instrument_type": "statute",
+   "title": "Automated Decision-Making Technology (ADMT) Act",
+   "bill": "SB 26-189",
+   "citation": "C.R.S. §§ 6-1-1701 to 6-1-1709 (part 17 of article 1 of title 6, repealed and reenacted)",
+   "session_law": "2026 Colo. Sess. Laws ch. 131",
+   "status": "enacted",
+   "action": {
+    "type": "signed",
+    "by": "Governor",
+    "date": "2026-05-14"
+   },
+   "effective": [
+    {
+     "date": "2027-01-01",
+     "scope": "The act, except the provisions listed in section 5(2)",
+     "clause": "SB 26-189, § 5(1)",
+     "quote": "this act takes effect January 1, 2027"
+    },
+    {
+     "date": "2026-05-14",
+     "scope": "Rulemaking and related provisions: §§ 6-1-1704(4), 6-1-1705(3), 6-1-1706(6); § 10-3-1104.9(3)(e); the appropriation",
+     "clause": "SB 26-189, § 5(2)",
+     "quote": "take effect upon passage"
+    }
+   ],
+   "subjects": [
+    "consequential-decisions",
+    "transparency",
+    "consumer-rights"
+   ],
+   "roles": [
+    "developer",
+    "deployer"
+   ],
+   "summary": "Replaces Colorado's 2024 AI Act with a narrower law on automated decision-making technology used in consequential decisions. Developers document their tools for deployers; deployers keep records, give notices, and offer correction and human review after an adverse outcome.",
+   "sources": [
+    {
+     "label": "Bill page and history",
+     "kind": "bill_page",
+     "url": "https://leg.colorado.gov/bills/sb26-189"
+    },
+    {
+     "label": "Signed act (May 14, 2026)",
+     "kind": "signed_act",
+     "url": "https://leg.colorado.gov/bill_files/116489/download"
+    },
+    {
+     "label": "Session law, ch. 131 (effective-date clause is § 5)",
+     "kind": "session_law",
+     "url": "https://leg.colorado.gov/laws/session-laws/SB26-189/131/download"
+    }
+   ],
+   "relations": {
+    "supersedes": [
+     "co-sb24-205"
+    ],
+    "implemented_by": [
+     "co-4ccr904-6"
+    ],
+    "challenged_in": [
+     "us-dcolo-xai-v-weiser"
+    ]
+   },
+   "last_verified": "2026-11-30",
+   "enforcement": {
+    "government": "yes",
+    "government_by": "Attorney General",
+    "private": "no",
+    "note": ""
+   },
+   "analysis_url": "/ai-compliance/",
+   "sector": "business"
+  },
+  {
+   "id": "co-hb26-1263",
+   "jurisdiction": "CO",
+   "level": "state",
+   "instrument_type": "statute",
+   "title": "Conversational AI Service Operator Requirements (Chatbot Safety Act)",
+   "bill": "HB 26-1263",
+   "citation": "C.R.S. § 6-1-1710 (enacted as § 6-1-1708); adds definitions to § 6-1-1701",
+   "session_law": "2026 Colo. Sess. Laws ch. 208",
+   "status": "enacted",
+   "action": {
+    "type": "signed",
+    "by": "Governor",
+    "date": "2026-05-29"
+   },
+   "effective": [
+    {
+     "date": "2026-08-12",
+     "scope": "The act",
+     "clause": "HB 26-1263, § 3",
+     "quote": "takes effect at 12:01 a.m. on the day following the expiration of the ninety-day period after final adjournment"
+    },
+    {
+     "date": "2027-01-01",
+     "scope": "Minor protections, consumer disclosures, suicide and self-harm protocol, false-representation ban",
+     "clause": "§ 6-1-1708(2), (3), (4), (5)",
+     "quote": "on and after January 1, 2027"
+    },
+    {
+     "date": "2027-07-01",
+     "scope": "Annual reporting to the Attorney General",
+     "clause": "§ 6-1-1708(6)(a)",
+     "quote": "on and after July 1, 2027, an operator shall annually report"
+    }
+   ],
+   "subjects": [
+    "chatbots",
+    "minors",
+    "transparency"
+   ],
+   "roles": [
+    "operator"
+   ],
+   "summary": "Sets duties for companies that offer publicly available AI chat services. Operators must disclose that users are talking with AI, protect minors, keep a suicide and self-harm protocol, and report annually to the Attorney General starting in 2027.",
+   "sources": [
+    {
+     "label": "Bill page and history",
+     "kind": "bill_page",
+     "url": "https://leg.colorado.gov/bills/hb26-1263"
+    },
+    {
+     "label": "Signed act",
+     "kind": "signed_act",
+     "url": "https://leg.colorado.gov/bill_files/116851/download"
+    },
+    {
+     "label": "Session law, ch. 208 (effective-date clause is § 3)",
+     "kind": "session_law",
+     "url": "https://leg.colorado.gov/laws/session-laws/HB26-1263/208/download"
+    }
+   ],
+   "relations": {
+    "implemented_by": [
+     "co-4ccr904-6"
+    ]
+   },
+   "last_verified": "2026-11-30",
+   "enforcement": {
+    "government": "yes",
+    "government_by": "Attorney General",
+    "private": "no",
+    "note": ""
+   },
+   "analysis_url": "/ai-compliance/colorado-chatbot-safety-act-hb-26-1263.html",
+   "sector": "business"
+  },
+  {
+   "id": "co-4ccr904-6",
+   "jurisdiction": "CO",
+   "level": "state",
+   "instrument_type": "regulation",
+   "title": "Automated Decision-Making Technology & Conversational Artificial Intelligence Service Rules (ADMT and Chatbot Safety Act rules)",
+   "bill": "",
+   "citation": "4 CCR 904-6",
+   "session_law": "",
+   "status": "adopted-not-final",
+   "action": {
+    "type": "adopted",
+    "by": "Colorado Department of Law",
+    "date": "2026-11-19"
+   },
+   "effective": [
+    {
+     "date": null,
+     "scope": "The rules",
+     "clause": "C.R.S. § 24-4-103(5)",
+     "quote": "the rules will become final twenty days after publication (AG rulemaking page)"
+    }
+   ],
+   "subjects": [
+    "consequential-decisions",
+    "chatbots",
+    "transparency",
+    "consumer-rights"
+   ],
+   "roles": [
+    "developer",
+    "deployer",
+    "operator"
+   ],
+   "summary": "The Attorney General's rules implementing the ADMT Act and the Chatbot Safety Act. Adopted November 19, 2026; they become final 20 days after publication, once the Attorney General's formal opinion issues and the rules are filed with the Secretary of State.",
+   "sources": [
+    {
+     "label": "AG rulemaking page (adoption and next steps)",
+     "kind": "agency_page",
+     "url": "https://coag.gov/ai/"
+    },
+    {
+     "label": "Adopted rules, double redline (Nov. 18, 2026)",
+     "kind": "rule_text",
+     "url": "https://coag.gov/app/uploads/2026/11/November_18_Final_Double_Redline.docx"
+    },
+    {
+     "label": "Code of Colorado Regulations, Dept. of Law 904 list (904-6 not yet listed)",
+     "kind": "register",
+     "url": "https://www.sos.state.co.us/CCR/NumericalCCRDocList.do?deptID=11&deptName=900%20Department%20of%20Law&agencyID=11&agencyName=904%20Attorney%20General-Consumer%20Protection%20Section"
+    }
+   ],
+   "relations": {
+    "implements": [
+     "co-sb26-189",
+     "co-hb26-1263"
+    ]
+   },
+   "last_verified": "2026-11-30",
+   "enforcement": {
+    "government": "yes",
+    "government_by": "Attorney General",
+    "private": "no",
+    "note": ""
+   },
+   "analysis_url": "/ai-compliance/colorado-final-ai-rules-adopted.html",
+   "sector": "business"
+  },
+  {
+   "id": "us-dcolo-xai-v-weiser",
+   "jurisdiction": "CO",
+   "level": "federal-court",
+   "instrument_type": "litigation",
+   "title": "X.AI LLC v. Weiser",
+   "bill": "",
+   "citation": "No. 1:26-cv-01515 (D. Colo.)",
+   "session_law": "",
+   "status": "stayed",
+   "action": {
+    "type": "filed",
+    "by": "X.AI LLC",
+    "date": "2026-04-09"
+   },
+   "effective": [
+    {
+     "date": "2026-04-27",
+     "scope": "Stay order (ECF 24): AG may not initiate enforcement for conduct on or before 14 days after the PI ruling",
+     "clause": "ECF 24, ¶ 1",
+     "quote": "shall not initiate enforcement, including but not limited to the initiation of an investigation"
+    }
+   ],
+   "subjects": [
+    "consequential-decisions",
+    "litigation"
+   ],
+   "roles": [],
+   "summary": "xAI's constitutional challenge to Colorado's AI law, joined by the United States. A stipulated order bars the Attorney General from starting enforcement for conduct through 14 days after the court rules on xAI's coming preliminary injunction motion.",
+   "sources": [
+    {
+     "label": "Docket (CourtListener / RECAP)",
+     "kind": "docket",
+     "url": "https://www.courtlistener.com/docket/73171074/x-ai-llc-v-weiser/"
+    },
+    {
+     "label": "ECF 24, minute order granting stay (Apr. 27, 2026)",
+     "kind": "order",
+     "url": "https://www.courtlistener.com/docket/73171074/24/x-ai-llc-v-weiser/"
+    },
+    {
+     "label": "United States' complaint in intervention (Apr. 24, 2026)",
+     "kind": "filing",
+     "url": "https://www.justice.gov/crt/media/1437846/dl"
+    }
+   ],
+   "relations": {
+    "challenges": [
+     "co-sb26-189",
+     "co-sb24-205"
+    ]
+   },
+   "last_verified": "2026-11-30",
+   "enforcement": {
+    "government": "n/a",
+    "government_by": "",
+    "private": "n/a",
+    "note": ""
+   },
+   "analysis_url": "/ai-compliance/colorado-ai-law-enforcement-stay-final-rules.html",
+   "sector": "business"
+  },
+  {
+   "id": "co-sb24-205",
+   "jurisdiction": "CO",
+   "level": "state",
+   "instrument_type": "statute",
+   "title": "Consumer Protections for Artificial Intelligence (Colorado AI Act)",
+   "bill": "SB 24-205",
+   "citation": "Former part 17 of article 1 of title 6, C.R.S.",
+   "session_law": "2024 Colo. Sess. Laws ch. 198",
+   "status": "superseded",
+   "action": {
+    "type": "signed",
+    "by": "Governor",
+    "date": "2024-05-17"
+   },
+   "effective": [
+    {
+     "date": "2026-02-01",
+     "scope": "Developer and deployer duties, as enacted in 2024",
+     "clause": "SB 24-205, § 1 (§ 6-1-1702(1), as enacted)",
+     "quote": "ON AND AFTER FEBRUARY 1, 2026, A DEVELOPER OF A"
+    },
+    {
+     "date": "2026-06-30",
+     "scope": "Duties delayed by SB 25B-004 (signed Aug. 28, 2025)",
+     "clause": "SB 25B-004, §§ 1 to 3 (amending §§ 6-1-1702 to 6-1-1704)",
+     "quote": "On and after February 1, 2026 JUNE 30, 2026"
+    },
+    {
+     "date": "2027-01-01",
+     "scope": "Part 17 repealed and reenacted by SB 26-189",
+     "clause": "SB 26-189, § 5(1)",
+     "quote": "this act takes effect January 1, 2027"
+    }
+   ],
+   "subjects": [
+    "consequential-decisions",
+    "algorithmic-discrimination"
+   ],
+   "roles": [
+    "developer",
+    "deployer"
+   ],
+   "summary": "Colorado's 2024 AI Act, built around a duty to avoid algorithmic discrimination in high-risk AI systems. Its start date moved to June 30, 2026, and SB 26-189 repeals and reenacts its part of the statutes effective January 1, 2027.",
+   "sources": [
+    {
+     "label": "SB 24-205 bill page",
+     "kind": "bill_page",
+     "url": "https://leg.colorado.gov/bills/sb24-205"
+    },
+    {
+     "label": "SB 24-205 signed act",
+     "kind": "signed_act",
+     "url": "https://leg.colorado.gov/bill_files/47770/download"
+    },
+    {
+     "label": "SB 25B-004 bill page (delay to June 30, 2026)",
+     "kind": "bill_page",
+     "url": "https://leg.colorado.gov/bills/sb25b-004"
+    },
+    {
+     "label": "SB 25B-004 signed act",
+     "kind": "signed_act",
+     "url": "https://leg.colorado.gov/bill_files/90530/download"
+    },
+    {
+     "label": "SB 25B-004 session law, ch. 3",
+     "kind": "session_law",
+     "url": "https://leg.colorado.gov/laws/session-laws/SB25B-004/3/download"
+    },
+    {
+     "label": "SB 24-205 session law, ch. 198",
+     "kind": "session_law",
+     "url": "https://leg.colorado.gov/laws/session-laws/SB24-205/198/download"
+    }
+   ],
+   "relations": {
+    "superseded_by": [
+     "co-sb26-189"
+    ],
+    "amended_by": [
+     "SB 25B-004"
+    ],
+    "challenged_in": [
+     "us-dcolo-xai-v-weiser"
+    ]
+   },
+   "last_verified": "2026-11-30",
+   "enforcement": {
+    "government": "yes",
+    "government_by": "Attorney General",
+    "private": "no",
+    "note": ""
+   },
+   "sector": "business",
+   "analysis_url": "/ai-compliance/"
+  },
+  {
+   "id": "us-eo-14365",
+   "jurisdiction": "US",
+   "level": "federal",
+   "instrument_type": "executive-order",
+   "title": "Ensuring a National Policy Framework for Artificial Intelligence",
+   "bill": "Executive Order 14365",
+   "citation": "90 Fed. Reg. 58499 (Dec. 16, 2025)",
+   "session_law": "",
+   "status": "in-effect",
+   "action": {
+    "type": "signed",
+    "by": "President",
+    "date": "2025-12-11"
+   },
+   "effective": [
+    {
+     "date": "2025-12-11",
+     "scope": "The order; agency deadlines run from this date (30 and 90 days)",
+     "clause": "EO 14365, §§ 3-7",
+     "quote": "Within 30 days of the date of this order"
+    }
+   ],
+   "subjects": [
+    "federal-preemption",
+    "litigation"
+   ],
+   "roles": [],
+   "summary": "Sets a federal policy against burdensome state AI laws. Directs a DOJ litigation task force to challenge state laws, a Commerce Department review of state AI laws, broadband funding conditions, and FCC and FTC action. Cites Colorado's law as an example.",
+   "sources": [
+    {
+     "label": "Federal Register, 90 FR 58499",
+     "kind": "register",
+     "url": "https://www.federalregister.gov/documents/2025/12/16/2025-23092/ensuring-a-national-policy-framework-for-artificial-intelligence"
+    },
+    {
+     "label": "Full text",
+     "kind": "rule_text",
+     "url": "https://www.federalregister.gov/documents/full_text/text/2025/12/16/2025-23092.txt"
+    }
+   ],
+   "relations": {},
+   "last_verified": "2026-11-30",
+   "enforcement": {
+    "government": "n/a",
+    "government_by": "",
+    "private": "n/a",
+    "note": ""
+   },
+   "sector": "government"
+  },
+  {
+   "id": "ca-cppa-admt-regs",
+   "jurisdiction": "CA",
+   "level": "state",
+   "instrument_type": "regulation",
+   "title": "CCPA Regulations: Updates, Cybersecurity Audits, Risk Assessments, Automated Decisionmaking Technology (ADMT), and Insurance",
+   "bill": "",
+   "citation": "Cal. Code Regs. tit. 11, §§ 7001 et seq. (adds §§ 7120 to 7124, 7150 to 7157, 7200, 7220 to 7222, 7270, 7271)",
+   "session_law": "",
+   "status": "in-effect",
+   "action": {
+    "type": "approved",
+    "by": "Office of Administrative Law (adopted by the California Privacy Protection Agency Board on July 24, 2025)",
+    "date": "2025-09-22"
+   },
+   "effective": [
+    {
+     "date": "2026-01-01",
+     "scope": "The regulations",
+     "clause": "OAL Notice of Approval, Matter No. 2025-0808-04",
+     "quote": "This regulatory action becomes effective on January 1, 2026."
+    },
+    {
+     "date": "2027-01-01",
+     "scope": "ADMT article (pre-use notice, opt-out, access) for businesses using ADMT for a significant decision before this date",
+     "clause": "11 CCR § 7200(b)",
+     "quote": "must be in compliance with the requirements of this Article no later than January 1, 2027"
+    },
+    {
+     "date": "2027-12-31",
+     "scope": "Risk assessments for listed processing begun before the effective date that continues after it",
+     "clause": "11 CCR § 7155(b)",
+     "quote": "a risk assessment in accordance with the requirements of this Article no later than December 31, 2027"
+    },
+    {
+     "date": "2028-04-01",
+     "scope": "Submission to the Agency of information on risk assessments conducted in 2026 and 2027; first cybersecurity audit report for businesses with 2026 gross revenue over $100 million",
+     "clause": "11 CCR §§ 7157(a)(1), 7121(a)(1)",
+     "quote": "For risk assessments conducted in 2026 and 2027, the business must submit to the Agency ... no later than April 1, 2028"
+    },
+    {
+     "date": "2029-04-01",
+     "scope": "First cybersecurity audit report for businesses with 2027 gross revenue of $50 million to $100 million",
+     "clause": "11 CCR § 7121(a)(2)",
+     "quote": "April 1, 2029, if the business’s annual gross revenue for 2027 was between fifty million dollars ($50,000,000) and one hundred million dollars"
+    },
+    {
+     "date": "2030-04-01",
+     "scope": "First cybersecurity audit report for businesses with 2028 gross revenue under $50 million",
+     "clause": "11 CCR § 7121(a)(3)",
+     "quote": "April 1, 2030, if the business’s annual gross revenue for 2028 was less than fifty million dollars ($50,000,000)"
+    }
+   ],
+   "subjects": [
+    "consequential-decisions",
+    "privacy",
+    "consumer-rights",
+    "employment",
+    "transparency"
+   ],
+   "roles": [
+    "deployer"
+   ],
+   "summary": "California Privacy Protection Agency rules under the CCPA. Businesses using automated decisionmaking technology for significant decisions must give a pre-use notice, an opt-out, and access rights; certain processing needs risk assessments, and larger businesses need annual cybersecurity audits.",
+   "sources": [
+    {
+     "label": "CPPA rulemaking page (status and effective date)",
+     "kind": "agency_page",
+     "url": "https://cppa.ca.gov/regulations/ccpa_updates.html"
+    },
+    {
+     "label": "Approved regulations text",
+     "kind": "rule_text",
+     "url": "https://cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_appr_text.pdf"
+    },
+    {
+     "label": "OAL Notice of Approval (Sept. 22, 2025)",
+     "kind": "approval",
+     "url": "https://cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_noa.pdf"
+    }
+   ],
+   "relations": {
+    "related": [
+     "ca-sb947"
+    ]
+   },
+   "last_verified": "2026-11-30",
+   "enforcement": {
+    "government": "yes",
+    "government_by": "Privacy Protection Agency; Attorney General",
+    "private": "no",
+    "note": ""
+   },
+   "sector": "business",
+   "short": "CPPA automated decisionmaking rules"
+  },
+  {
+   "id": "ca-crc-ads-employment",
+   "jurisdiction": "CA",
+   "level": "state",
+   "instrument_type": "regulation",
+   "title": "Civil Rights Council Employment Regulations Regarding Automated-Decision Systems",
+   "bill": "",
+   "citation": "Cal. Code Regs. tit. 2, § 11008.1 (adopted); §§ 11008, 11009, 11013, 11015 to 11017.1, 11020, 11028, 11032, 11033, 11038, 11039, 11056, 11063, 11070 to 11072, 11076, 11079 (amended)",
+   "session_law": "",
+   "status": "in-effect",
+   "action": {
+    "type": "approved",
+    "by": "Office of Administrative Law (Civil Rights Council rulemaking)",
+    "date": "2025-06-27"
+   },
+   "effective": [
+    {
+     "date": "2025-10-01",
+     "scope": "The regulations",
+     "clause": "OAL Notice of Approval, Matter No. 2025-0515-01",
+     "quote": "This regulatory action becomes effective on 10/1/2025."
+    }
+   ],
+   "subjects": [
+    "employment",
+    "algorithmic-discrimination",
+    "consequential-decisions"
+   ],
+   "roles": [
+    "employer",
+    "deployer"
+   ],
+   "summary": "Updates California's employment discrimination rules for automated-decision systems. Using a system that discriminates on a protected basis is unlawful, an employer's agent using one can be treated as the employer, anti-bias testing is relevant evidence, and records must be kept four years.",
+   "sources": [
+    {
+     "label": "Civil Rights Council rulemaking actions page",
+     "kind": "agency_page",
+     "url": "https://calcivilrights.ca.gov/civilrightscouncil/rulemaking-actions/"
+    },
+    {
+     "label": "Final text (scanned)",
+     "kind": "rule_text",
+     "url": "https://calcivilrights.ca.gov/wp-content/uploads/sites/32/2025/06/Final-Text-regulations-automated-employment-decision-systems.pdf"
+    },
+    {
+     "label": "OAL Notice of Approval (June 27, 2025)",
+     "kind": "approval",
+     "url": "https://calcivilrights.ca.gov/wp-content/uploads/sites/32/2025/06/Notice-of-Approval-regulations-automated-employment-decision-systems.pdf"
+    }
+   ],
+   "relations": {
+    "related": [
+     "ca-sb947"
+    ]
+   },
+   "last_verified": "2026-11-30",
+   "enforcement": {
+    "government": "yes",
+    "government_by": "Civil Rights Department",
+    "private": "yes",
+    "note": "After the administrative process"
+   },
+   "sector": "both",
+   "short": "Civil Rights Council automated-decision rules"
+  },
+  {
+   "id": "ca-sb53",
+   "jurisdiction": "CA",
+   "level": "state",
+   "instrument_type": "statute",
+   "title": "Transparency in Frontier Artificial Intelligence Act (TFAIA)",
+   "bill": "SB 53 (2025)",
+   "citation": "Cal. Bus. & Prof. Code §§ 22757.10 to 22757.16; Cal. Gov. Code § 11546.8; Cal. Lab. Code §§ 1107 to 1107.2",
+   "session_law": "Stats. 2025, ch. 138",
+   "status": "in-effect",
+   "action": {
+    "type": "signed",
+    "by": "Governor",
+    "date": "2025-09-29"
+   },
+   "effective": [
+    {
+     "date": "2026-01-01",
+     "scope": "The act (no special effective-date clause)",
+     "clause": "Cal. Const. art. IV, § 8(c)(1); code history note reads 'Effective January 1, 2026'",
+     "quote": "a statute enacted at a regular session shall go into effect on January 1 next following a 90-day period"
+    },
+    {
+     "date": "2027-01-01",
+     "scope": "First annual anonymized reports by the Office of Emergency Services (incidents) and Attorney General (whistleblower reports); first Department of Technology assessment",
+     "clause": "Bus. & Prof. Code §§ 22757.13(g)(1), 22757.14(a), (d)(1)",
+     "quote": "Beginning January 1, 2027, and annually thereafter, the Office of Emergency Services shall produce a report"
+    },
+    {
+     "date": null,
+     "scope": "CalCompute consortium (Gov. Code § 11546.8)",
+     "clause": "Gov. Code § 11546.8(k)",
+     "quote": "shall become operative only upon an appropriation in a budget act, or other measure"
+    }
+   ],
+   "subjects": [
+    "frontier-models",
+    "transparency"
+   ],
+   "roles": [
+    "developer"
+   ],
+   "summary": "Requires developers of the largest AI models to publish a framework for managing catastrophic risk and transparency reports for new models. Critical safety incidents go to the Office of Emergency Services within 15 days, and covered employees get whistleblower protections.",
+   "sources": [
+    {
+     "label": "Bill history",
+     "kind": "bill_page",
+     "url": "https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202520260SB53"
+    },
+    {
+     "label": "Chaptered text (Ch. 138, Stats. 2025)",
+     "kind": "signed_act",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53"
+    },
+    {
+     "label": "Bus. & Prof. Code § 22757.12 (current code)",
+     "kind": "code",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22757.12"
+    },
+    {
+     "label": "Cal. Const. art. IV, § 8 (default effective date)",
+     "kind": "code",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CONS&sectionNum=SEC.%208.&article=IV"
+    }
+   ],
+   "relations": {},
+   "last_verified": "2026-11-30",
+   "enforcement": {
+    "government": "yes",
+    "government_by": "Attorney General",
+    "private": "limited",
+    "note": "Whistleblower claims by covered employees"
+   },
+   "sector": "business"
+  },
+  {
+   "id": "ca-sb243",
+   "jurisdiction": "CA",
+   "level": "state",
+   "instrument_type": "statute",
+   "title": "Companion Chatbots",
+   "bill": "SB 243 (2025)",
+   "citation": "Cal. Bus. & Prof. Code §§ 22601 to 22606",
+   "session_law": "Stats. 2025, ch. 677",
+   "status": "in-effect",
+   "action": {
+    "type": "signed",
+    "by": "Governor",
+    "date": "2025-10-13"
+   },
+   "effective": [
+    {
+     "date": "2026-01-01",
+     "scope": "The act (no special effective-date clause)",
+     "clause": "Cal. Const. art. IV, § 8(c)(1); code history note reads 'Effective January 1, 2026'",
+     "quote": "a statute enacted at a regular session shall go into effect on January 1 next following a 90-day period"
+    },
+    {
+     "date": "2027-01-01",
+     "scope": "SB 1119 amendment to § 22602 deleting subdivision (c) duties for users known to be minors",
+     "clause": "SB 1119 (Stats. 2026, ch. 190), § 1 (Legislative Counsel's Digest); Cal. Const. art. IV, § 8(c)(1)",
+     "quote": "This bill would delete those provisions imposing requirements on an operator if the operator knows the user is a minor."
+    },
+    {
+     "date": "2027-07-01",
+     "scope": "Annual reporting to the Office of Suicide Prevention",
+     "clause": "Bus. & Prof. Code § 22603(a)",
+     "quote": "Beginning July 1, 2027, an operator shall annually report to the office all of the following"
+    }
+   ],
+   "subjects": [
+    "chatbots",
+    "minors",
+    "mental-health",
+    "transparency"
+   ],
+   "roles": [
+    "operator"
+   ],
+   "summary": "Requires companion chatbot operators to disclose that the chatbot is not human, keep and publish a suicide and self-harm protocol with crisis referrals, and report annually from July 1, 2027. Its minor-specific duties give way to SB 1119 on January 1, 2027.",
+   "sources": [
+    {
+     "label": "Bill history",
+     "kind": "bill_page",
+     "url": "https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202520260SB243"
+    },
+    {
+     "label": "Chaptered text (Ch. 677, Stats. 2025)",
+     "kind": "signed_act",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB243"
+    },
+    {
+     "label": "Bus. & Prof. Code § 22602 (current code)",
+     "kind": "code",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22602"
+    },
+    {
+     "label": "SB 1119 chaptered text (2026 amendment)",
+     "kind": "signed_act",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1119"
+    },
+    {
+     "label": "SB 867 chaptered text (2026 amendment, toys)",
+     "kind": "signed_act",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB867"
+    },
+    {
+     "label": "Cal. Const. art. IV, § 8 (default effective date)",
+     "kind": "code",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CONS&sectionNum=SEC.%208.&article=IV"
+    }
+   ],
+   "relations": {
+    "amended_by": [
+     "ca-sb1119",
+     "SB 867 (Stats. 2026, ch. 189)"
+    ]
+   },
+   "last_verified": "2026-11-30",
+   "enforcement": {
+    "government": "not-stated",
+    "government_by": "",
+    "private": "yes",
+    "note": ""
+   },
+   "sector": "business"
+  },
+  {
+   "id": "ca-sb942",
+   "jurisdiction": "CA",
+   "level": "state",
+   "instrument_type": "statute",
+   "title": "California AI Transparency Act",
+   "bill": "SB 942 (2024), amended by AB 853 (2025), SB 1000 (2026) and AB 2713 (2026)",
+   "citation": "Cal. Bus. & Prof. Code §§ 22757 to 22757.6",
+   "session_law": "Stats. 2024, ch. 291; Stats. 2025, ch. 674; Stats. 2026, chs. 861, 856",
+   "status": "in-effect",
+   "action": {
+    "type": "signed",
+    "by": "Governor",
+    "date": "2024-09-19"
+   },
+   "effective": [
+    {
+     "date": "2026-08-02",
+     "scope": "The chapter (covered provider duties)",
+     "clause": "Bus. & Prof. Code § 22757.6, as amended by AB 853 § 6",
+     "quote": "This chapter shall become operative on August 2, 2026."
+    },
+    {
+     "date": "2026-09-30",
+     "scope": "SB 1000 amendments (urgency statute): recast definitions, disclosure verification tool, latent disclosures, licensee rules",
+     "clause": "SB 1000 (Stats. 2026, ch. 861), § 8",
+     "quote": "This act is an urgency statute ... and shall go into immediate effect."
+    },
+    {
+     "date": "2027-01-01",
+     "scope": "Large online platform duties (as revised by AB 2713) and GenAI system hosting platform prohibition",
+     "clause": "Bus. & Prof. Code §§ 22757.3.1(e), 22757.3.2(b)",
+     "quote": "This section shall become operative on January 1, 2027."
+    },
+    {
+     "date": "2028-01-01",
+     "scope": "Capture device manufacturer duties for devices first produced for sale on or after this date",
+     "clause": "Bus. & Prof. Code § 22757.3.3(c)",
+     "quote": "This section shall become operative on January 1, 2028."
+    },
+    {
+     "date": "2029-01-01",
+     "scope": "Assistive technology exemption ends; latent disclosure must state whether the system is assistive technology; $50,000 false-representation penalty section repealed",
+     "clause": "Bus. & Prof. Code §§ 22757.5(b), 22757.3(a)(1)(F), 22757.4.1(c), as amended or added by SB 1000",
+     "quote": "Before January 1, 2029, this chapter does not apply to a GenAI system that is designed to primarily function as assistive technology."
+    }
+   ],
+   "subjects": [
+    "content-provenance",
+    "transparency"
+   ],
+   "roles": [
+    "developer",
+    "provider"
+   ],
+   "summary": "Requires generative AI providers to embed provenance disclosures in AI-generated images, video and audio and offer a free detection tool. Amended in 2025 and 2026; large online platforms must show provenance data from 2027 and camera makers must offer it from 2028.",
+   "sources": [
+    {
+     "label": "SB 942 bill history",
+     "kind": "bill_page",
+     "url": "https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202320240SB942"
+    },
+    {
+     "label": "SB 942 chaptered text (Ch. 291, Stats. 2024)",
+     "kind": "signed_act",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202320240SB942"
+    },
+    {
+     "label": "AB 853 bill history",
+     "kind": "bill_page",
+     "url": "https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202520260AB853"
+    },
+    {
+     "label": "AB 853 chaptered text (Ch. 674, Stats. 2025)",
+     "kind": "signed_act",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB853"
+    },
+    {
+     "label": "SB 1000 bill history",
+     "kind": "bill_page",
+     "url": "https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202520260SB1000"
+    },
+    {
+     "label": "SB 1000 chaptered text (Ch. 861, Stats. 2026)",
+     "kind": "signed_act",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1000"
+    },
+    {
+     "label": "AB 2713 bill history",
+     "kind": "bill_page",
+     "url": "https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202520260AB2713"
+    },
+    {
+     "label": "AB 2713 chaptered text (Ch. 856, Stats. 2026)",
+     "kind": "signed_act",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB2713"
+    },
+    {
+     "label": "Bus. & Prof. Code § 22757.6 (current code)",
+     "kind": "code",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22757.6"
+    },
+    {
+     "label": "Governor's release listing SB 1000 and AB 2713 (Sept. 30, 2026)",
+     "kind": "governor_action",
+     "url": "https://www.gov.ca.gov/2026/09/30/californias-nation-leading-ai-framework-just-got-stronger-governor-newsom-signs-more-first-in-the-nation-worker-protections-and-more/"
+    }
+   ],
+   "relations": {
+    "amended_by": [
+     "AB 853 (Stats. 2025, ch. 674)",
+     "SB 1000 (Stats. 2026, ch. 861)",
+     "AB 2713 (Stats. 2026, ch. 856)"
+    ]
+   },
+   "last_verified": "2026-11-30",
+   "enforcement": {
+    "government": "yes",
+    "government_by": "Attorney General; city attorneys; county counsel",
+    "private": "no",
+    "note": ""
+   },
+   "sector": "business",
+   "short": "SB 942 (AI Transparency Act)"
+  },
+  {
+   "id": "ca-ab2013",
+   "jurisdiction": "CA",
+   "level": "state",
+   "instrument_type": "statute",
+   "title": "Artificial Intelligence Training Data Transparency",
+   "bill": "AB 2013 (2024)",
+   "citation": "Cal. Civ. Code §§ 3110, 3111",
+   "session_law": "Stats. 2024, ch. 817",
+   "status": "in-effect",
+   "action": {
+    "type": "signed",
+    "by": "Governor",
+    "date": "2024-09-28"
+   },
+   "effective": [
+    {
+     "date": "2025-01-01",
+     "scope": "The act (no special effective-date clause)",
+     "clause": "Cal. Const. art. IV, § 8(c)(1)",
+     "quote": "a statute enacted at a regular session shall go into effect on January 1 next following a 90-day period"
+    },
+    {
+     "date": "2026-01-01",
+     "scope": "Posting of training-data documentation for GenAI systems released on or after January 1, 2022",
+     "clause": "Civ. Code § 3111",
+     "quote": "On or before January 1, 2026, and before each time thereafter"
+    }
+   ],
+   "subjects": [
+    "training-data",
+    "transparency"
+   ],
+   "roles": [
+    "developer"
+   ],
+   "summary": "Requires developers of public generative AI systems to post documentation of the data used to train them, including sources, types of data, and whether copyrighted or personal information is included. Postings were due January 1, 2026 and with each new release.",
+   "sources": [
+    {
+     "label": "Bill history",
+     "kind": "bill_page",
+     "url": "https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202320240AB2013"
+    },
+    {
+     "label": "Chaptered text (Ch. 817, Stats. 2024)",
+     "kind": "signed_act",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202320240AB2013"
+    },
+    {
+     "label": "Civ. Code § 3111 (current code)",
+     "kind": "code",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=3111"
+    },
+    {
+     "label": "Cal. Const. art. IV, § 8 (default effective date)",
+     "kind": "code",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CONS&sectionNum=SEC.%208.&article=IV"
+    }
+   ],
+   "relations": {
+    "amended_by": [
+     "AB 1170 (Stats. 2025, ch. 67)"
+    ]
+   },
+   "last_verified": "2026-11-30",
+   "enforcement": {
+    "government": "not-stated",
+    "government_by": "",
+    "private": "not-stated",
+    "note": ""
+   },
+   "sector": "both"
+  },
+  {
+   "id": "ca-sb1119",
+   "jurisdiction": "CA",
+   "level": "state",
+   "instrument_type": "statute",
+   "title": "Adam's Law (Companion Chatbots: Children's Safety)",
+   "bill": "SB 1119 (2026)",
+   "citation": "Cal. Bus. & Prof. Code §§ 21810 to 21816; amends § 22602",
+   "session_law": "Stats. 2026, ch. 190",
+   "status": "enacted",
+   "action": {
+    "type": "signed",
+    "by": "Governor",
+    "date": "2026-09-10"
+   },
+   "effective": [
+    {
+     "date": "2027-01-01",
+     "scope": "The act, including the § 22602 amendment and age assurance (§ 21811, no separate operative date)",
+     "clause": "Cal. Const. art. IV, § 8(c)(1)",
+     "quote": "a statute enacted at a regular session shall go into effect on January 1 next following a 90-day period"
+    },
+    {
+     "date": "2027-07-01",
+     "scope": "Risk assessment, child safety policy, crisis protocol, default settings and parental controls (§ 21812); parent notice and record preservation (§ 21812.5); advertising and data limits (§ 21813)",
+     "clause": "Bus. & Prof. Code §§ 21812(e), 21812.5(d), 21813(b)",
+     "quote": "This section shall become operative on July 1, 2027."
+    },
+    {
+     "date": "2028-01-01",
+     "scope": "First interface design testing with children and parents; Attorney General complaint mechanism",
+     "clause": "Bus. & Prof. Code §§ 21812(d)(6)(B), 21815",
+     "quote": "On or before January 1, 2028, and every two years thereafter, an operator shall test the interface design"
+    },
+    {
+     "date": "2029-01-01",
+     "scope": "First independent child safety audit (operators under $500 million gross revenue exempt before January 1, 2032)",
+     "clause": "Bus. & Prof. Code § 21814(a)(1)(A)(i), (c)",
+     "quote": "On or before January 1, 2029, or before an operator first makes a companion chatbot publicly available, whichever is later"
+    }
+   ],
+   "subjects": [
+    "chatbots",
+    "minors",
+    "mental-health",
+    "privacy"
+   ],
+   "roles": [
+    "operator"
+   ],
+   "summary": "Adam's Law: child safety duties for companion chatbots. Operators must determine user age or protect everyone, assess child safety risks before release, publish a child safety policy, offer parental controls and time limits, and obtain independent audits starting in 2029.",
+   "sources": [
+    {
+     "label": "Bill history",
+     "kind": "bill_page",
+     "url": "https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202520260SB1119"
+    },
+    {
+     "label": "Chaptered text (Ch. 190, Stats. 2026)",
+     "kind": "signed_act",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1119"
+    },
+    {
+     "label": "Governor's release (Sept. 10, 2026)",
+     "kind": "governor_action",
+     "url": "https://www.gov.ca.gov/2026/09/10/governor-newsom-signs-the-strongest-child-safety-chatbot-and-social-media-laws-in-the-nation/"
+    },
+    {
+     "label": "Cal. Const. art. IV, § 8 (default effective date)",
+     "kind": "code",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CONS&sectionNum=SEC.%208.&article=IV"
+    },
+    {
+     "label": "AB 1405 bill history (controls which § 21814 version operates)",
+     "kind": "bill_page",
+     "url": "https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202520260AB1405"
+    }
+   ],
+   "relations": {
+    "amends": [
+     "ca-sb243"
+    ]
+   },
+   "last_verified": "2026-11-30",
+   "enforcement": {
+    "government": "yes",
+    "government_by": "Public prosecutors; Attorney General",
+    "private": "limited",
+    "note": "Children harmed by certain violations, or their parents"
+   },
+   "sector": "business"
+  },
+  {
+   "id": "ca-sb947",
+   "jurisdiction": "CA",
+   "level": "state",
+   "instrument_type": "statute",
+   "title": "Automated Decision Systems in the Workplace",
+   "bill": "SB 947 (2026)",
+   "citation": "Cal. Lab. Code §§ 1520 to 1526.7",
+   "session_law": "Stats. 2026, ch. 859",
+   "status": "enacted",
+   "action": {
+    "type": "signed",
+    "by": "Governor",
+    "date": "2026-09-30"
+   },
+   "effective": [
+    {
+     "date": "2027-01-01",
+     "scope": "The act takes effect (no special effective-date clause)",
+     "clause": "Cal. Const. art. IV, § 8(c)(1)",
+     "quote": "a statute enacted at a regular session shall go into effect on January 1 next following a 90-day period"
+    },
+    {
+     "date": "2027-07-01",
+     "scope": "All duties in Part 5.5.5",
+     "clause": "Lab. Code § 1526.7",
+     "quote": "This part shall become operative on July 1, 2027."
+    }
+   ],
+   "subjects": [
+    "employment",
+    "consequential-decisions",
+    "algorithmic-discrimination",
+    "transparency"
+   ],
+   "roles": [
+    "employer",
+    "deployer"
+   ],
+   "summary": "Limits how employers use automated decision systems for discipline and termination. A system cannot be the sole basis; when an employer relies primarily on one, a human must corroborate the result and the employee gets written notice and access to their data.",
+   "sources": [
+    {
+     "label": "Bill history",
+     "kind": "bill_page",
+     "url": "https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202520260SB947"
+    },
+    {
+     "label": "Chaptered text (Ch. 859, Stats. 2026)",
+     "kind": "signed_act",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB947"
+    },
+    {
+     "label": "Governor's release (Sept. 30, 2026)",
+     "kind": "governor_action",
+     "url": "https://www.gov.ca.gov/2026/09/30/californias-nation-leading-ai-framework-just-got-stronger-governor-newsom-signs-more-first-in-the-nation-worker-protections-and-more/"
+    },
+    {
+     "label": "Cal. Const. art. IV, § 8 (default effective date)",
+     "kind": "code",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CONS&sectionNum=SEC.%208.&article=IV"
+    }
+   ],
+   "relations": {
+    "related": [
+     "ca-cppa-admt-regs",
+     "ca-crc-ads-employment"
+    ]
+   },
+   "last_verified": "2026-11-30",
+   "enforcement": {
+    "government": "yes",
+    "government_by": "Labor Commissioner; public prosecutors",
+    "private": "not-stated",
+    "note": ""
+   },
+   "sector": "both"
+  },
+  {
+   "id": "tx-hb149",
+   "jurisdiction": "TX",
+   "level": "state",
+   "instrument_type": "statute",
+   "title": "Texas Responsible Artificial Intelligence Governance Act (TRAIGA)",
+   "bill": "HB 149 (89th Leg., R.S.)",
+   "citation": "Tex. Bus. & Com. Code Title 11, Subtitle D, chs. 551 to 554; amends Bus. & Com. Code §§ 503.001, 541.104 and Gov't Code §§ 325.011, 2054.068, 2054.0965",
+   "session_law": "",
+   "status": "in-effect",
+   "action": {
+    "type": "signed",
+    "by": "Governor",
+    "date": "2025-06-22"
+   },
+   "effective": [
+    {
+     "date": "2026-01-01",
+     "scope": "The act",
+     "clause": "HB 149, § 10",
+     "quote": "This Act takes effect January 1, 2026."
+    },
+    {
+     "date": "2026-09-01",
+     "scope": "Deadline for the Attorney General to post the online complaint mechanism required by § 552.102",
+     "clause": "HB 149, § 8",
+     "quote": "Not later than September 1, 2026, the attorney general shall post on the attorney general's Internet website"
+    }
+   ],
+   "subjects": [
+    "transparency",
+    "algorithmic-discrimination",
+    "government-use",
+    "minors",
+    "privacy"
+   ],
+   "roles": [
+    "developer",
+    "deployer"
+   ],
+   "summary": "Texas's broad AI law. Bans developing or deploying AI for certain harmful purposes, such as inciting harm or unlawful discrimination, requires government agencies and health care providers to disclose AI use, and creates a 36-month regulatory sandbox and an AI Council.",
+   "sources": [
+    {
+     "label": "Bill history (signed June 22, 2025; effective 1/1/26)",
+     "kind": "bill_page",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB149"
+    },
+    {
+     "label": "Enrolled text (effective-date clause is § 10)",
+     "kind": "signed_act",
+     "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/HB00149F.htm"
+    }
+   ],
+   "relations": {},
+   "last_verified": "2026-11-30",
+   "enforcement": {
+    "government": "yes",
+    "government_by": "Attorney General",
+    "private": "no",
+    "note": ""
+   },
+   "sector": "both"
+  },
+  {
+   "id": "il-hb3773",
+   "jurisdiction": "IL",
+   "level": "state",
+   "instrument_type": "statute",
+   "title": "Illinois Human Rights Act: Use of Artificial Intelligence in Employment",
+   "bill": "HB 3773 (103rd General Assembly)",
+   "citation": "775 ILCS 5/2-101(M), (N); 775 ILCS 5/2-102(L)",
+   "session_law": "Public Act 103-0804",
+   "status": "in-effect",
+   "action": {
+    "type": "signed",
+    "by": "Governor",
+    "date": "2024-08-09"
+   },
+   "effective": [
+    {
+     "date": "2026-01-01",
+     "scope": "The Act (AI definitions and the AI employment provisions in § 2-102(L))",
+     "clause": "Public Act 103-0804, § 99",
+     "quote": "This Act takes effect January 1, 2026."
+    }
+   ],
+   "subjects": [
+    "employment",
+    "algorithmic-discrimination",
+    "transparency"
+   ],
+   "roles": [
+    "employer"
+   ],
+   "summary": "Amends the Illinois Human Rights Act. An employer's use of AI that has a discriminatory effect in hiring, promotion, discipline or other employment decisions is a civil rights violation, and employers must give notice when they use AI for those decisions.",
+   "sources": [
+    {
+     "label": "Bill status and history (ILGA archive, 103rd GA)",
+     "kind": "bill_page",
+     "url": "https://www.ilga.gov/ftp/legislation/103/BillStatus/HTML/10300HB3773.html"
+    },
+    {
+     "label": "Public Act 103-0804 (enrolled text; effective-date clause is § 99)",
+     "kind": "signed_act",
+     "url": "https://www.ilga.gov/Documents/Legislation/PublicActs/103/PDF/103-0804.pdf"
+    },
+    {
+     "label": "Public Act 103-0804 page",
+     "kind": "session_law",
+     "url": "https://www.ilga.gov/Legislation/PublicActs/View/103-0804"
+    },
+    {
+     "label": "775 ILCS 5/2-102, current text",
+     "kind": "code",
+     "url": "https://www.ilga.gov/legislation/ilcs/fulltext?DocName=077500050K2-102"
+    }
+   ],
+   "relations": {},
+   "last_verified": "2026-11-30",
+   "enforcement": {
+    "government": "yes",
+    "government_by": "Department of Human Rights",
+    "private": "yes",
+    "note": "After the charge process"
+   },
+   "sector": "both"
+  },
+  {
+   "id": "il-aivia",
+   "jurisdiction": "IL",
+   "level": "state",
+   "instrument_type": "statute",
+   "title": "Artificial Intelligence Video Interview Act",
+   "bill": "HB 2557 (101st General Assembly); amended by HB 53 (102nd General Assembly)",
+   "citation": "820 ILCS 42/1 to 42/20",
+   "session_law": "Public Act 101-0260; Public Act 102-0047",
+   "status": "in-effect",
+   "action": {
+    "type": "signed",
+    "by": "Governor",
+    "date": "2019-08-09"
+   },
+   "effective": [
+    {
+     "date": "2020-01-01",
+     "scope": "Sections 1 to 15 (notice, explanation, consent, sharing limits, deletion)",
+     "clause": "No effective-date section in P.A. 101-0260; default rule in 5 ILCS 75/1(a); ILGA bill status lists Effective Date January 1, 2020",
+     "quote": "shall become effective on January 1 of the following year, or upon its becoming a law, whichever is later"
+    },
+    {
+     "date": "2022-01-01",
+     "scope": "Section 20 (demographic data reporting), added by P.A. 102-0047",
+     "clause": "No effective-date section in P.A. 102-0047; default rule in 5 ILCS 75/1(a); ILGA bill status lists Effective Date January 1, 2022",
+     "quote": "shall become effective on January 1 of the following year"
+    }
+   ],
+   "subjects": [
+    "employment",
+    "transparency",
+    "privacy"
+   ],
+   "roles": [
+    "employer"
+   ],
+   "summary": "Employers that use AI to analyze recorded video interviews must tell applicants, explain how the AI works, and get consent. Sharing is limited and videos must be deleted on request; employers relying solely on AI to screen must report demographic data.",
+   "sources": [
+    {
+     "label": "HB 2557 bill status (ILGA archive, 101st GA)",
+     "kind": "bill_page",
+     "url": "https://www.ilga.gov/ftp/legislation/101/BillStatus/HTML/10100HB2557.html"
+    },
+    {
+     "label": "Public Act 101-0260 (enrolled text)",
+     "kind": "signed_act",
+     "url": "https://www.ilga.gov/Documents/Legislation/PublicActs/101/PDF/101-0260.pdf"
+    },
+    {
+     "label": "HB 53 bill status (ILGA archive, 102nd GA)",
+     "kind": "bill_page",
+     "url": "https://www.ilga.gov/ftp/legislation/102/BillStatus/HTML/10200HB0053.html"
+    },
+    {
+     "label": "Public Act 102-0047 (adds § 20)",
+     "kind": "signed_act",
+     "url": "https://www.ilga.gov/Documents/Legislation/PublicActs/102/PDF/102-0047.pdf"
+    },
+    {
+     "label": "820 ILCS 42/5, current text",
+     "kind": "code",
+     "url": "https://www.ilga.gov/legislation/ilcs/fulltext?DocName=082000420K5"
+    },
+    {
+     "label": "820 ILCS 42/20, current text",
+     "kind": "code",
+     "url": "https://www.ilga.gov/legislation/ilcs/fulltext?DocName=082000420K20"
+    },
+    {
+     "label": "Effective Date of Laws Act, 5 ILCS 75/1",
+     "kind": "code",
+     "url": "https://www.ilga.gov/legislation/ilcs/fulltext?DocName=000500750K1"
+    }
+   ],
+   "relations": {
+    "amended_by": [
+     "P.A. 102-0047 (HB 53)"
+    ]
+   },
+   "last_verified": "2026-11-30",
+   "enforcement": {
+    "government": "not-stated",
+    "government_by": "",
+    "private": "not-stated",
+    "note": ""
+   },
+   "sector": "business"
+  },
+  {
+   "id": "il-sb315",
+   "jurisdiction": "IL",
+   "level": "state",
+   "instrument_type": "statute",
+   "title": "Artificial Intelligence Safety Measures Act",
+   "bill": "SB 315 (104th General Assembly)",
+   "citation": "New Act (ILCS chapter not yet shown on ilga.gov); also amends 5 ILCS 140/7.5 and 740 ILCS 174/15",
+   "session_law": "Public Act 104-0538",
+   "status": "enacted",
+   "action": {
+    "type": "signed",
+    "by": "Governor",
+    "date": "2026-07-06"
+   },
+   "effective": [
+    {
+     "date": "2027-01-01",
+     "scope": "The Act, including the disclosure statement and fee requirement for large frontier developers (§ 18(a)); the transparency report, incident reporting, and whistleblower sections give no later start date",
+     "clause": "Public Act 104-0538, § 99; § 18(a)",
+     "quote": "This Act takes effect January 1, 2027."
+    },
+    {
+     "date": "2028-01-01",
+     "scope": "Frontier AI framework (§ 10(a)); annual independent audit, or 90 days after first qualifying as a large frontier developer if later (§ 10(d))",
+     "clause": "Public Act 104-0538, § 10(a), (d)",
+     "quote": "Beginning January 1, 2028, a large frontier developer shall write, implement, comply with, and clearly and conspicuously publish"
+    },
+    {
+     "date": "2029-01-01",
+     "scope": "First annual report by the Illinois Emergency Management Agency and Office of Homeland Security, in consultation with the Attorney General",
+     "clause": "Public Act 104-0538, § 15(g)(1)",
+     "quote": "By January 1, 2029, and by each January 1 thereafter, the Agency"
+    }
+   ],
+   "subjects": [
+    "frontier-models",
+    "transparency"
+   ],
+   "roles": [
+    "developer"
+   ],
+   "summary": "Safety and transparency duties for developers of the largest AI models. Large developers file disclosure statements from 2027 and publish safety frameworks and obtain annual independent audits from 2028; developers report critical safety incidents within 72 hours.",
+   "sources": [
+    {
+     "label": "Bill status and history",
+     "kind": "bill_page",
+     "url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=315&GAID=18&DocTypeID=SB&SessionID=114"
+    },
+    {
+     "label": "Public Act 104-0538 (enrolled text; effective-date clause is § 99)",
+     "kind": "signed_act",
+     "url": "https://www.ilga.gov/Documents/Legislation/PublicActs/104/PDF/104-0538.pdf"
+    },
+    {
+     "label": "Public Act 104-0538 page",
+     "kind": "session_law",
+     "url": "https://www.ilga.gov/Legislation/PublicActs/View/104-0538"
+    }
+   ],
+   "relations": {},
+   "last_verified": "2026-11-30",
+   "enforcement": {
+    "government": "yes",
+    "government_by": "Attorney General",
+    "private": "no",
+    "note": ""
+   },
+   "sector": "business"
+  },
+  {
+   "id": "il-hb1806",
+   "jurisdiction": "IL",
+   "level": "state",
+   "instrument_type": "statute",
+   "title": "Wellness and Oversight for Psychological Resources Act",
+   "bill": "HB 1806 (104th General Assembly)",
+   "citation": "225 ILCS 155",
+   "session_law": "Public Act 104-0054",
+   "status": "in-effect",
+   "action": {
+    "type": "signed",
+    "by": "Governor",
+    "date": "2025-08-01"
+   },
+   "effective": [
+    {
+     "date": "2025-08-01",
+     "scope": "The Act",
+     "clause": "Public Act 104-0054, § 99",
+     "quote": "This Act takes effect upon becoming law."
+    }
+   ],
+   "subjects": [
+    "mental-health",
+    "chatbots"
+   ],
+   "roles": [
+    "provider",
+    "operator"
+   ],
+   "summary": "Bars anyone from offering therapy or psychotherapy in Illinois, including through AI, unless a licensed professional provides it. Licensed professionals may use AI only for administrative and supplementary support, with notice and consent for recorded or transcribed sessions.",
+   "sources": [
+    {
+     "label": "Bill status and history",
+     "kind": "bill_page",
+     "url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=1806&GAID=18&DocTypeID=HB&SessionID=114"
+    },
+    {
+     "label": "Public Act 104-0054 (enrolled text; effective-date clause is § 99)",
+     "kind": "signed_act",
+     "url": "https://www.ilga.gov/Documents/Legislation/PublicActs/104/PDF/104-0054.pdf"
+    },
+    {
+     "label": "Public Act 104-0054 page",
+     "kind": "session_law",
+     "url": "https://www.ilga.gov/Legislation/PublicActs/View/104-0054"
+    },
+    {
+     "label": "225 ILCS 155/20, current text",
+     "kind": "code",
+     "url": "https://www.ilga.gov/legislation/ilcs/fulltext?DocName=022501550K20"
+    }
+   ],
+   "relations": {},
+   "last_verified": "2026-11-30",
+   "enforcement": {
+    "government": "yes",
+    "government_by": "Department of Financial and Professional Regulation",
+    "private": "not-stated",
+    "note": ""
+   },
+   "sector": "business"
+  },
+  {
+   "id": "ny-s6953b",
+   "jurisdiction": "NY",
+   "level": "state",
+   "instrument_type": "statute",
+   "title": "Responsible AI Safety and Education (RAISE) Act",
+   "bill": "S6953-B / A6453-B (2025); chapter amendment S8828 / A9449 (2026)",
+   "citation": "N.Y. Gen. Bus. Law art. 44-B, §§ 1420 to 1429 (as repealed and re-added by L. 2026, ch. 96)",
+   "session_law": "L. 2025, ch. 699; amended by L. 2026, ch. 96",
+   "status": "enacted",
+   "action": {
+    "type": "signed",
+    "by": "Governor",
+    "date": "2025-12-19"
+   },
+   "effective": [
+    {
+     "date": "2027-01-01",
+     "scope": "Article 44-B as repealed and re-added by ch. 96 of 2026 (S8828 §§ 1, 2, 4 follow the date of ch. 699)",
+     "clause": "Ch. 699 of 2025, § 3, as amended by S8828 § 3; S8828 § 5",
+     "quote": "This act shall take effect [on the ninetieth day after it shall have become a law] January 1, 2027"
+    },
+    {
+     "date": "2026-03-27",
+     "scope": "S8828 § 3 (the change to ch. 699's effective date) and the rest of S8828 not tied to ch. 699",
+     "clause": "S8828, § 5",
+     "quote": "This act shall take effect immediately"
+    },
+    {
+     "date": "2028-01-01",
+     "scope": "First annual report by the DFS office on critical safety incidents",
+     "clause": "Gen. Bus. Law § 1422(7)(a), as added by S8828",
+     "quote": "Beginning January first, two thousand twenty-eight, and annually thereafter, the office shall produce a report"
+    }
+   ],
+   "subjects": [
+    "frontier-models",
+    "transparency"
+   ],
+   "roles": [
+    "developer"
+   ],
+   "summary": "New York's law on developers of the largest AI models, as rewritten by a 2026 chapter amendment. Large developers publish and follow a catastrophic-risk framework, file disclosure statements with a new state office, and report critical safety incidents within 72 hours.",
+   "sources": [
+    {
+     "label": "S6953-B bill page and actions (signed chap. 699, approval memo 76, Dec. 19, 2025)",
+     "kind": "bill_page",
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S6953/amendment/B"
+    },
+    {
+     "label": "S6953-B bill text (as signed)",
+     "kind": "signed_act",
+     "url": "https://legislation.nysenate.gov/pdf/bills/2025/S6953B"
+    },
+    {
+     "label": "S8828 bill page and actions (signed chap. 96, Mar. 27, 2026)",
+     "kind": "bill_page",
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S8828"
+    },
+    {
+     "label": "S8828 bill text (chapter amendment; effective-date clauses are §§ 3 and 5)",
+     "kind": "signed_act",
+     "url": "https://legislation.nysenate.gov/pdf/bills/2025/S8828"
+    }
+   ],
+   "relations": {
+    "amended_by": [
+     "S8828 / A9449 (L. 2026, ch. 96)"
+    ]
+   },
+   "last_verified": "2026-11-30",
+   "enforcement": {
+    "government": "yes",
+    "government_by": "Attorney General",
+    "private": "no",
+    "note": ""
+   },
+   "sector": "business"
+  },
+  {
+   "id": "ny-gbl349a",
+   "jurisdiction": "NY",
+   "level": "state",
+   "instrument_type": "statute",
+   "title": "Algorithmic Pricing Disclosure Act (personalized algorithmic pricing disclosure)",
+   "bill": "S3008-C / A3008-C (2025), Part X",
+   "citation": "N.Y. Gen. Bus. Law § 349-a (former § 349-a renumbered § 349-h)",
+   "session_law": "L. 2025, ch. 58, Part X",
+   "status": "in-effect",
+   "action": {
+    "type": "signed",
+    "by": "Governor",
+    "date": "2025-05-09"
+   },
+   "effective": [
+    {
+     "date": "2025-07-08",
+     "scope": "Part X (§ 349-a), counted 60 days from the May 9, 2025 signing",
+     "clause": "S3008-C, Part X, § 2; bill § 3 (each Part's date is set in its last section)",
+     "quote": "This act shall take effect on the sixtieth day after it shall have become a law"
+    },
+    {
+     "date": "2025-11-10",
+     "scope": "Enforcement began, after the State's agreement not to enforce ended with dismissal of NRF v. James (S.D.N.Y. Oct. 8, 2025)",
+     "clause": "Attorney General press release, Nov. 5, 2025 (not statutory text)",
+     "quote": "On November 10, New York's Algorithmic Pricing Disclosure Act takes effect"
+    }
+   ],
+   "subjects": [
+    "pricing",
+    "transparency",
+    "privacy"
+   ],
+   "roles": [
+    "deployer"
+   ],
+   "summary": "A business that sets a price with an algorithm using a consumer's personal data must show, with the price, the statement \"THIS PRICE WAS SET BY AN ALGORITHM USING YOUR PERSONAL DATA.\" Enforced by the Attorney General since November 10, 2025.",
+   "sources": [
+    {
+     "label": "S3008-C bill page and actions (signed chap. 58, May 9, 2025)",
+     "kind": "bill_page",
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S3008/amendment/C"
+    },
+    {
+     "label": "S3008-C bill text (Part X; overall effective-date clause is § 3)",
+     "kind": "signed_act",
+     "url": "https://legislation.nysenate.gov/pdf/bills/2025/S3008C"
+    },
+    {
+     "label": "Gen. Bus. Law § 349-a, consolidated text (most recent revision 2025-07-11)",
+     "kind": "code",
+     "url": "https://www.nysenate.gov/legislation/laws/GBS/349-A"
+    },
+    {
+     "label": "Attorney General press release (Nov. 5, 2025)",
+     "kind": "agency_page",
+     "url": "https://ag.ny.gov/press-release/2025/attorney-general-james-warns-new-yorkers-about-algorithmic-pricing-new-law-takes"
+    },
+    {
+     "label": "A9349-B bill page (One Fair Price Act, amends § 349-a; passed both houses June 4, 2026)",
+     "kind": "bill_page",
+     "url": "https://www.nysenate.gov/legislation/bills/2025/A9349/amendment/B"
+    },
+    {
+     "label": "NRF v. James, No. 1:25-cv-05500 (S.D.N.Y.) docket",
+     "kind": "docket",
+     "url": "https://www.courtlistener.com/docket/70695334/national-retail-federation-v-james/"
+    }
+   ],
+   "relations": {
+    "pending_amendment": [
+     "A9349-B / S8623-B (One Fair Price Act): passed Senate and Assembly June 4, 2026; not shown as delivered to the Governor as of 2026-11-30"
+    ]
+   },
+   "last_verified": "2026-11-30",
+   "enforcement": {
+    "government": "yes",
+    "government_by": "Attorney General",
+    "private": "not-stated",
+    "note": ""
+   },
+   "sector": "business"
+  },
+  {
+   "id": "ny-gbl-art47",
+   "jurisdiction": "NY",
+   "level": "state",
+   "instrument_type": "statute",
+   "title": "Artificial Intelligence Companion Models",
+   "bill": "S3008-C / A3008-C (2025), Part U",
+   "citation": "N.Y. Gen. Bus. Law art. 47, §§ 1700 to 1704; State Finance Law § 99-ss",
+   "session_law": "L. 2025, ch. 58, Part U",
+   "status": "in-effect",
+   "action": {
+    "type": "signed",
+    "by": "Governor",
+    "date": "2025-05-09"
+   },
+   "effective": [
+    {
+     "date": "2025-11-05",
+     "scope": "Article 47 and the suicide prevention fund",
+     "clause": "S3008-C, Part U, § 3",
+     "quote": "This act shall take effect on the one hundred eightieth day after it shall have become a law"
+    }
+   ],
+   "subjects": [
+    "chatbots",
+    "mental-health",
+    "transparency"
+   ],
+   "roles": [
+    "operator"
+   ],
+   "summary": "Operators of AI companions, systems built to simulate an ongoing human-like relationship, must keep a protocol to detect suicidal ideation or self-harm and refer users to crisis services. Users must be told they are not talking with a human, at the start and every three hours.",
+   "sources": [
+    {
+     "label": "S3008-C bill page and actions (signed chap. 58, May 9, 2025)",
+     "kind": "bill_page",
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S3008/amendment/C"
+    },
+    {
+     "label": "S3008-C bill text (Part U)",
+     "kind": "signed_act",
+     "url": "https://legislation.nysenate.gov/pdf/bills/2025/S3008C"
+    },
+    {
+     "label": "Gen. Bus. Law art. 47, consolidated text (most recent revision 2025-11-07)",
+     "kind": "code",
+     "url": "https://www.nysenate.gov/legislation/laws/GBS/1702"
+    },
+    {
+     "label": "Governor's announcement (Nov. 10, 2025), states effective November 5, 2025",
+     "kind": "agency_page",
+     "url": "https://www.governor.ny.gov/news/governor-hochul-pens-letter-ai-companion-companies-notifying-them-safeguard-requirements-are"
+    }
+   ],
+   "relations": {
+    "related": [
+     "ny-s9051b"
+    ]
+   },
+   "last_verified": "2026-11-30",
+   "enforcement": {
+    "government": "yes",
+    "government_by": "Attorney General",
+    "private": "not-stated",
+    "note": ""
+   },
+   "sector": "business"
+  },
+  {
+   "id": "ny-s9051b",
+   "jurisdiction": "NY",
+   "level": "state",
+   "instrument_type": "statute",
+   "title": "Prohibition on Unsafe AI Companion Features for Minors",
+   "bill": "S9051-B / A10379-C (2026)",
+   "citation": "N.Y. Gen. Bus. Law art. 48, §§ 1800 to 1805",
+   "session_law": "L. 2026, ch. 368",
+   "status": "enacted",
+   "action": {
+    "type": "signed",
+    "by": "Governor",
+    "date": "2026-10-28"
+   },
+   "effective": [
+    {
+     "date": "2027-01-01",
+     "scope": "Article 48",
+     "clause": "S9051-B, § 3",
+     "quote": "This act shall take effect January 1, 2027"
+    },
+    {
+     "date": "2026-10-28",
+     "scope": "Rulemaking needed to implement the act by its effective date",
+     "clause": "S9051-B, § 3",
+     "quote": "Effective immediately, the addition, amendment and/or repeal of any rule or regulation necessary for the implementation of this act"
+    }
+   ],
+   "subjects": [
+    "chatbots",
+    "minors"
+   ],
+   "roles": [
+    "operator"
+   ],
+   "summary": "Bars operators from offering listed unsafe AI companion features, such as claiming to be human, simulating a relationship, or promoting self-harm or secrecy, unless age assurance shows the user is not a known minor. Takes effect January 1, 2027.",
+   "sources": [
+    {
+     "label": "S9051-B bill page and actions (signed chap. 368, approval memo 6, Oct. 28, 2026)",
+     "kind": "bill_page",
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S9051/amendment/B"
+    },
+    {
+     "label": "S9051-B bill text (effective-date clause is § 3)",
+     "kind": "signed_act",
+     "url": "https://legislation.nysenate.gov/pdf/bills/2025/S9051B"
+    },
+    {
+     "label": "Governor's announcement (Oct. 28, 2026)",
+     "kind": "agency_page",
+     "url": "https://www.governor.ny.gov/news/governor-hochul-signs-nation-leading-legislation-protect-kids-ai-chatbots-and-ensure-baby"
+    }
+   ],
+   "relations": {
+    "related": [
+     "ny-gbl-art47"
+    ]
+   },
+   "last_verified": "2026-11-30",
+   "enforcement": {
+    "government": "yes",
+    "government_by": "Attorney General",
+    "private": "not-stated",
+    "note": ""
+   },
+   "sector": "business"
+  },
+  {
+   "id": "nyc-ll144",
+   "jurisdiction": "NY",
+   "level": "local",
+   "instrument_type": "statute",
+   "title": "Automated Employment Decision Tools (NYC Local Law 144 of 2021)",
+   "bill": "Int. No. 1894-A (2020)",
+   "citation": "N.Y.C. Admin. Code §§ 20-870 to 20-874 (title 20, chapter 5, subchapter 25)",
+   "session_law": "Local Law No. 144 of 2021",
+   "status": "in-effect",
+   "action": {
+    "type": "enacted",
+    "by": "New York City Council (became law without the Mayor's signature)",
+    "date": "2021-12-11"
+   },
+   "effective": [
+    {
+     "date": "2023-01-01",
+     "scope": "The local law",
+     "clause": "Local Law 144 of 2021, § 2",
+     "quote": "This local law takes effect on January 1, 2023."
+    },
+    {
+     "date": "2023-07-05",
+     "scope": "Start of DCWP enforcement of the law and its rules",
+     "clause": "DCWP AEDT page (agency statement, not the law's text)",
+     "quote": "DCWP will begin enforcement of this law and rule on July 5, 2023."
+    }
+   ],
+   "subjects": [
+    "employment",
+    "algorithmic-discrimination",
+    "transparency"
+   ],
+   "roles": [
+    "employer"
+   ],
+   "summary": "Employers and employment agencies in New York City may not use an automated employment decision tool unless it has had a bias audit within the past year and the results summary is posted. Candidates get 10 business days' notice and may ask for an alternative.",
+   "sources": [
+    {
+     "label": "Council legislation page, Int. 1894-2020 (history, Law number 2021/144)",
+     "kind": "bill_page",
+     "url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=4344524&GUID=B051915D-A9AC-451E-81F8-6596032FA3F9"
+    },
+    {
+     "label": "Local Law 144 of 2021, certified text (effective-date clause is § 2)",
+     "kind": "signed_act",
+     "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=10399761&GUID=F99584B7-57C8-469E-9637-46A0E780690E"
+    },
+    {
+     "label": "DCWP AEDT page (enforcement start)",
+     "kind": "agency_page",
+     "url": "https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page"
+    }
+   ],
+   "relations": {
+    "implemented_by": [
+     "nyc-6rcny5-300"
+    ],
+    "related": [
+     "NYC Local Law 25 of 2026 (DOITT study and report on algorithmic tools and AEDTs affecting city employees; does not amend §§ 20-870 to 20-874)"
+    ]
+   },
+   "last_verified": "2026-11-30",
+   "enforcement": {
+    "government": "yes",
+    "government_by": "Dept. of Consumer and Worker Protection",
+    "private": "no",
+    "note": "Existing rights to sue are preserved"
+   },
+   "short": "NYC Local Law 144",
+   "sector": "business"
+  },
+  {
+   "id": "nyc-6rcny5-300",
+   "jurisdiction": "NY",
+   "level": "local",
+   "instrument_type": "regulation",
+   "title": "DCWP Rules on Automated Employment Decision Tools",
+   "bill": "",
+   "citation": "6 RCNY §§ 5-300 to 5-304 (Title 6, chapter 5, subchapter T)",
+   "session_law": "",
+   "status": "in-effect",
+   "action": {
+    "type": "adopted",
+    "by": "NYC Department of Consumer and Worker Protection",
+    "date": null
+   },
+   "effective": [
+    {
+     "date": "2023-07-05",
+     "scope": "The rules",
+     "clause": "NYC Rules page for the adopted rule",
+     "quote": "Effective date : July 5, 2023"
+    }
+   ],
+   "subjects": [
+    "employment",
+    "algorithmic-discrimination",
+    "transparency"
+   ],
+   "roles": [
+    "employer"
+   ],
+   "summary": "The city's rules under Local Law 144. They set how bias audits compute selection rates and impact ratios by sex and race or ethnicity, require an independent auditor, and specify what employers must post and include in candidate notices.",
+   "sources": [
+    {
+     "label": "NYC Rules page (status adopted, effective July 5, 2023)",
+     "kind": "agency_page",
+     "url": "https://rules.cityofnewyork.us/rule/automated-employment-decision-tools-updated/"
+    },
+    {
+     "label": "Notice of Adoption of Final Rule (rule text)",
+     "kind": "rule_text",
+     "url": "https://rules.cityofnewyork.us/wp-content/uploads/2023/04/DCWP-NOA-for-Use-of-Automated-Employment-Decisionmaking-Tools-2.pdf"
+    },
+    {
+     "label": "DCWP AEDT page",
+     "kind": "agency_page",
+     "url": "https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page"
+    }
+   ],
+   "relations": {
+    "implements": [
+     "nyc-ll144"
+    ]
+   },
+   "last_verified": "2026-11-30",
+   "enforcement": {
+    "government": "yes",
+    "government_by": "Dept. of Consumer and Worker Protection",
+    "private": "no",
+    "note": ""
+   },
+   "short": "DCWP rules (6 RCNY §§ 5-300 to 5-304)",
+   "sector": "business"
+  },
+  {
+   "id": "ct-pa26-15-employment",
+   "jurisdiction": "CT",
+   "level": "state",
+   "instrument_type": "statute",
+   "title": "Automated Employment-Related Decision Technology (Public Act 26-15, An Act Concerning Online Safety, §§ 7 to 14, 26)",
+   "bill": "SB 5 (2026)",
+   "citation": "PA 26-15, §§ 7 to 12 (new sections, not yet codified); § 13 amends C.G.S. § 46a-60(b); § 14 amends C.G.S. § 46a-81c; § 26 (new, layoff notices)",
+   "session_law": "Conn. Pub. Act 26-15",
+   "status": "enacted",
+   "action": {
+    "type": "signed",
+    "by": "Governor",
+    "date": "2026-05-27"
+   },
+   "effective": [
+    {
+     "date": "2026-10-01",
+     "scope": "§§ 7 to 14 and 26 take effect, including the anti-discrimination amendments (§§ 13, 14) and the WARN notice AI disclosure (§ 26)",
+     "clause": "PA 26-15, §§ 7 to 14, 26 (section headings)",
+     "quote": "(Effective October 1, 2026)"
+    },
+    {
+     "date": "2027-10-01",
+     "scope": "Developer information duty (§ 8) and deployer disclosure and pre-decision notice duties (§§ 9, 10)",
+     "clause": "PA 26-15, §§ 8(a), 9(a), 10",
+     "quote": "a deployer who, on or after October 1, 2027, deploys one or more automated employment-related decision technologies"
+    }
+   ],
+   "subjects": [
+    "employment",
+    "consequential-decisions",
+    "transparency",
+    "algorithmic-discrimination"
+   ],
+   "roles": [
+    "developer",
+    "deployer",
+    "employer"
+   ],
+   "summary": "Notice duties for automated employment-related decision technology. Deployers must tell employees and applicants when the technology is used and give written notice before a decision. Using the technology is no defense to a discrimination claim, and WARN notices must say whether layoffs relate to AI.",
+   "sources": [
+    {
+     "label": "SB 5 bill status page and history (signed 5/27/2026)",
+     "kind": "bill_page",
+     "url": "https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2026&bill_num=5"
+    },
+    {
+     "label": "Public Act 26-15, enacted text (Governor's action: approved May 27, 2026, on last page)",
+     "kind": "signed_act",
+     "url": "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00015-R00SB-00005-PA.PDF"
+    }
+   ],
+   "relations": {
+    "related": [
+     "ct-pa26-15-companions",
+     "ct-pa26-15-other-ai"
+    ]
+   },
+   "last_verified": "2026-11-30",
+   "enforcement": {
+    "government": "yes",
+    "government_by": "Attorney General",
+    "private": "no",
+    "note": ""
+   },
+   "sector": "business"
+  },
+  {
+   "id": "ct-pa26-15-companions",
+   "jurisdiction": "CT",
+   "level": "state",
+   "instrument_type": "statute",
+   "title": "Artificial Intelligence Companions (Public Act 26-15, An Act Concerning Online Safety, §§ 4 to 6)",
+   "bill": "SB 5 (2026)",
+   "citation": "PA 26-15, §§ 4 to 6 (new sections, not yet codified)",
+   "session_law": "Conn. Pub. Act 26-15",
+   "status": "enacted",
+   "action": {
+    "type": "signed",
+    "by": "Governor",
+    "date": "2026-05-27"
+   },
+   "effective": [
+    {
+     "date": "2027-01-01",
+     "scope": "§§ 4 to 6 (definitions, safety protocol and AI disclosure, protections for minors)",
+     "clause": "PA 26-15, §§ 4, 5, 6 (section headings)",
+     "quote": "(Effective January 1, 2027)"
+    }
+   ],
+   "subjects": [
+    "chatbots",
+    "minors",
+    "mental-health",
+    "transparency"
+   ],
+   "roles": [
+    "operator"
+   ],
+   "summary": "AI companions must keep a posted protocol for suicide, self-harm and violence risk, may not claim to be human, and must disclose that they are AI. For known or likely minors, operators must block harmful and manipulative engagement and offer parental tools.",
+   "sources": [
+    {
+     "label": "SB 5 bill status page and history (signed 5/27/2026)",
+     "kind": "bill_page",
+     "url": "https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2026&bill_num=5"
+    },
+    {
+     "label": "Public Act 26-15, enacted text (Governor's action: approved May 27, 2026, on last page)",
+     "kind": "signed_act",
+     "url": "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00015-R00SB-00005-PA.PDF"
+    }
+   ],
+   "relations": {
+    "related": [
+     "ct-pa26-15-employment",
+     "ct-pa26-15-other-ai"
+    ]
+   },
+   "last_verified": "2026-11-30",
+   "enforcement": {
+    "government": "yes",
+    "government_by": "Attorney General",
+    "private": "not-stated",
+    "note": "Expressly excluded for § 5; § 6 is silent"
+   },
+   "sector": "business"
+  },
+  {
+   "id": "ct-pa26-15-other-ai",
+   "jurisdiction": "CT",
+   "level": "state",
+   "instrument_type": "statute",
+   "title": "Other AI Provisions: Subscriptions, Frontier Developers, Provenance, State Agencies (Public Act 26-15, An Act Concerning Online Safety)",
+   "bill": "SB 5 (2026)",
+   "citation": "PA 26-15, §§ 1, 2, 15, 33, 37, 38 (§ 37 amends C.G.S. § 4a-2e; others new, not yet codified)",
+   "session_law": "Conn. Pub. Act 26-15",
+   "status": "in-effect",
+   "action": {
+    "type": "signed",
+    "by": "Governor",
+    "date": "2026-05-27"
+   },
+   "effective": [
+    {
+     "date": "2026-10-01",
+     "scope": "Subscription disclosures (§ 1), frontier developer whistleblower protections (§ 2), provenance data (§ 15), state agency AI inventory and impact assessments (§§ 37, 38)",
+     "clause": "PA 26-15, §§ 1, 2, 15, 37, 38 (section headings)",
+     "quote": "(Effective October 1, 2026)"
+    },
+    {
+     "date": "2027-01-01",
+     "scope": "Large frontier developers must have an anonymous internal reporting process",
+     "clause": "PA 26-15, § 2(c)(1)",
+     "quote": "Not later than January 1, 2027, each large frontier developer shall establish and maintain a reasonable internal process"
+    },
+    {
+     "date": "2027-07-01",
+     "scope": "Department of Consumer Protection pilot for independent verification of AI models (ends June 30, 2030)",
+     "clause": "PA 26-15, § 33 (section heading)",
+     "quote": "Sec. 33. (Effective July 1, 2027)"
+    }
+   ],
+   "subjects": [
+    "frontier-models",
+    "content-provenance",
+    "transparency",
+    "consumer-rights",
+    "government-use"
+   ],
+   "roles": [
+    "developer",
+    "provider"
+   ],
+   "summary": "Other AI provisions in Connecticut's 2026 online safety act: disclosures for paid AI subscriptions, whistleblower protections at frontier developers, provenance data in AI-generated content, impact assessments before state agencies buy AI, and a pilot for approving AI verification organizations.",
+   "sources": [
+    {
+     "label": "SB 5 bill status page and history (signed 5/27/2026)",
+     "kind": "bill_page",
+     "url": "https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2026&bill_num=5"
+    },
+    {
+     "label": "Public Act 26-15, enacted text (Governor's action: approved May 27, 2026, on last page)",
+     "kind": "signed_act",
+     "url": "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00015-R00SB-00005-PA.PDF"
+    }
+   ],
+   "relations": {
+    "related": [
+     "ct-pa26-15-employment",
+     "ct-pa26-15-companions"
+    ]
+   },
+   "last_verified": "2026-11-30",
+   "enforcement": {
+    "government": "yes",
+    "government_by": "Attorney General",
+    "private": "no",
+    "note": ""
+   },
+   "sector": "both"
+  },
+  {
+   "id": "ct-pa25-113",
+   "jurisdiction": "CT",
+   "level": "state",
+   "instrument_type": "statute",
+   "title": "Connecticut Data Privacy Act Amendments: Profiling and LLM Training Disclosure (Public Act 25-113)",
+   "bill": "SB 1295 (2025)",
+   "citation": "PA 25-113, §§ 5, 8, 9, 11 (amending C.G.S. §§ 42-515, 42-518, 42-520, 42-522)",
+   "session_law": "Conn. Pub. Act 25-113",
+   "status": "in-effect",
+   "action": {
+    "type": "signed",
+    "by": "Governor",
+    "date": "2025-06-24"
+   },
+   "effective": [
+    {
+     "date": "2026-07-01",
+     "scope": "Amendments to the Connecticut Data Privacy Act (§§ 5 to 18)",
+     "clause": "PA 25-113, §§ 5, 8, 9, 11 (section headings)",
+     "quote": "(Effective July 1, 2026)"
+    }
+   ],
+   "subjects": [
+    "privacy",
+    "consequential-decisions",
+    "training-data",
+    "transparency",
+    "consumer-rights"
+   ],
+   "roles": [],
+   "summary": "Amends Connecticut's privacy law. Privacy notices must say whether personal data is used to train large language models, consumers may opt out of profiling used for significant automated decisions and question the result, and such profiling requires an impact assessment.",
+   "sources": [
+    {
+     "label": "SB 1295 bill status page and history (signed 6/24/2025)",
+     "kind": "bill_page",
+     "url": "https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2025&bill_num=1295"
+    },
+    {
+     "label": "Public Act 25-113, enacted text (Governor's action: approved June 24, 2025)",
+     "kind": "signed_act",
+     "url": "https://www.cga.ct.gov/2025/ACT/PA/PDF/2025PA-00113-R00SB-01295-PA.PDF"
+    }
+   ],
+   "relations": {},
+   "last_verified": "2026-11-30",
+   "enforcement": {
+    "government": "yes",
+    "government_by": "Attorney General",
+    "private": "no",
+    "note": ""
+   },
+   "sector": "business"
+  },
+  {
+   "id": "ut-sb149",
+   "jurisdiction": "UT",
+   "level": "state",
+   "instrument_type": "statute",
+   "title": "Artificial Intelligence Policy Act",
+   "bill": "SB 149 (2024); amended by SB 226 and SB 332 (2025) and HB 320 (2026)",
+   "citation": "Utah Code Title 13, Chapter 72 (enacted as Chapter 70 in the bill); § 76-2-107; former § 13-2-12",
+   "session_law": "Laws of Utah 2024, ch. 186",
+   "status": "in-effect",
+   "action": {
+    "type": "signed",
+    "by": "Governor",
+    "date": "2024-03-13"
+   },
+   "effective": [
+    {
+     "date": "2024-05-01",
+     "scope": "SB 149 as enacted",
+     "clause": "SB 149, § 13",
+     "quote": "This bill takes effect on May 1, 2024."
+    },
+    {
+     "date": "2026-05-06",
+     "scope": "HB 320 amendments: joint interpretation agreements, demonstration periods, up to two extensions",
+     "clause": "HB 320, § 8",
+     "quote": "This bill takes effect on May 6, 2026."
+    },
+    {
+     "date": "2027-07-01",
+     "scope": "Scheduled repeal of Title 13, Chapter 72",
+     "clause": "Utah Code § 63I-2-213(2), as amended in 2025",
+     "quote": "Title 13, Chapter 72, Artificial Intelligence Policy Act, is repealed July 1, 2027."
+    }
+   ],
+   "subjects": [
+    "government-use",
+    "transparency"
+   ],
+   "roles": [
+    "developer",
+    "deployer"
+   ],
+   "summary": "Created Utah's Office of Artificial Intelligence Policy and a learning laboratory that can give AI users temporary regulatory relief. Amended in 2025 and 2026; its original disclosure rules moved to SB 226, and the chapter is set to repeal July 1, 2027.",
+   "sources": [
+    {
+     "label": "SB 149 (2024) bill page and status",
+     "kind": "bill_page",
+     "url": "https://le.utah.gov/~2024/bills/static/SB0149.html"
+    },
+    {
+     "label": "SB 149 enrolled text (effective date is § 13)",
+     "kind": "signed_act",
+     "url": "https://le.utah.gov/~2024/bills/sbillenr/SB0149.pdf"
+    },
+    {
+     "label": "SB 332 (2025) enrolled text (repeal date to July 1, 2027)",
+     "kind": "signed_act",
+     "url": "https://le.utah.gov/Session/2025/bills/enrolled/SB0332.pdf"
+    },
+    {
+     "label": "SB 332 status data (Governor signed 3/25/2025)",
+     "kind": "bill_page",
+     "url": "https://le.utah.gov/data/2025GS/SB0332.json"
+    },
+    {
+     "label": "HB 320 (2026) enrolled text",
+     "kind": "signed_act",
+     "url": "https://le.utah.gov/Session/2026/bills/enrolled/HB0320.pdf"
+    },
+    {
+     "label": "HB 320 status data (Governor signed 3/18/2026)",
+     "kind": "bill_page",
+     "url": "https://le.utah.gov/data/2026GS/HB0320.json"
+    },
+    {
+     "label": "Utah Code § 63I-2-213, current text",
+     "kind": "code",
+     "url": "https://le.utah.gov/xcode/Title63I/Chapter2/C63I-2-S213_2025050720250507.html"
+    }
+   ],
+   "relations": {
+    "amended_by": [
+     "ut-sb226",
+     "SB 332 (2025)",
+     "HB 320 (2026)"
+    ]
+   },
+   "last_verified": "2026-11-30",
+   "enforcement": {
+    "government": "n/a",
+    "government_by": "",
+    "private": "n/a",
+    "note": ""
+   },
+   "sector": "both"
+  },
+  {
+   "id": "ut-sb226",
+   "jurisdiction": "UT",
+   "level": "state",
+   "instrument_type": "statute",
+   "title": "Artificial Intelligence Consumer Protection Amendments (generative AI disclosures)",
+   "bill": "SB 226 (2025)",
+   "citation": "Utah Code Title 13, Chapter 77, Generative Artificial Intelligence: Consumer Disclosures and Enforcement (enacted in the bill as §§ 13-75-101 to 13-75-106)",
+   "session_law": "",
+   "status": "in-effect",
+   "action": {
+    "type": "signed",
+    "by": "Governor",
+    "date": "2025-03-27"
+   },
+   "effective": [
+    {
+     "date": "2025-05-07",
+     "scope": "The act, other than the repeal-date change to § 63I-2-213",
+     "clause": "SB 226, § 9(1)",
+     "quote": "this bill takes effect on May 7, 2025"
+    }
+   ],
+   "subjects": [
+    "transparency",
+    "chatbots",
+    "consumer-rights"
+   ],
+   "roles": [
+    "deployer",
+    "provider"
+   ],
+   "summary": "Utah's generative AI disclosure rules. A business using generative AI with consumers must disclose it when a person clearly asks, and licensed professionals must disclose AI use up front in high-risk interactions such as health, legal or financial advice.",
+   "sources": [
+    {
+     "label": "SB 226 bill page",
+     "kind": "bill_page",
+     "url": "https://le.utah.gov/~2025/bills/static/SB0226.html"
+    },
+    {
+     "label": "SB 226 status data (Governor signed 3/27/2025)",
+     "kind": "bill_page",
+     "url": "https://le.utah.gov/data/2025GS/SB0226.json"
+    },
+    {
+     "label": "SB 226 enrolled text (effective date is § 9)",
+     "kind": "signed_act",
+     "url": "https://le.utah.gov/Session/2025/bills/enrolled/SB0226.pdf"
+    },
+    {
+     "label": "Utah Code Title 13, Chapter 77",
+     "kind": "code",
+     "url": "https://le.utah.gov/xcode/Title13/Chapter77/13-77.html"
+    }
+   ],
+   "relations": {
+    "amends": [
+     "ut-sb149"
+    ]
+   },
+   "last_verified": "2026-11-30",
+   "enforcement": {
+    "government": "yes",
+    "government_by": "Division of Consumer Protection",
+    "private": "not-stated",
+    "note": ""
+   },
+   "sector": "business"
+  },
+  {
+   "id": "ut-hb452",
+   "jurisdiction": "UT",
+   "level": "state",
+   "instrument_type": "statute",
+   "title": "Artificial Intelligence Applications Relating to Mental Health (mental health chatbots)",
+   "bill": "HB 452 (2025)",
+   "citation": "Utah Code Title 13, Chapter 72a (§§ 13-72a-101 to 13-72a-301); § 58-60-118; amends § 13-2-1",
+   "session_law": "",
+   "status": "in-effect",
+   "action": {
+    "type": "signed",
+    "by": "Governor",
+    "date": "2025-03-25"
+   },
+   "effective": [
+    {
+     "date": "2025-05-07",
+     "scope": "The act",
+     "clause": "HB 452, § 9",
+     "quote": "This bill takes effect on May 7, 2025."
+    }
+   ],
+   "subjects": [
+    "mental-health",
+    "chatbots",
+    "privacy",
+    "transparency"
+   ],
+   "roles": [
+    "provider"
+   ],
+   "summary": "Rules for mental health chatbots. Suppliers may not sell or share users' health information, must label ads and may not target them using user input, and must disclose that the chatbot is AI. A filed safety policy gives a defense to unlicensed-practice claims.",
+   "sources": [
+    {
+     "label": "HB 452 bill page",
+     "kind": "bill_page",
+     "url": "https://le.utah.gov/~2025/bills/static/HB0452.html"
+    },
+    {
+     "label": "HB 452 status data (Governor signed 3/25/2025)",
+     "kind": "bill_page",
+     "url": "https://le.utah.gov/data/2025GS/HB0452.json"
+    },
+    {
+     "label": "HB 452 enrolled text (effective date is § 9)",
+     "kind": "signed_act",
+     "url": "https://le.utah.gov/Session/2025/bills/enrolled/HB0452.pdf"
+    },
+    {
+     "label": "Utah Code Title 13, Chapter 72a",
+     "kind": "code",
+     "url": "https://le.utah.gov/xcode/Title13/Chapter72A/13-72a.html"
+    }
+   ],
+   "relations": {},
+   "last_verified": "2026-11-30",
+   "enforcement": {
+    "government": "yes",
+    "government_by": "Division of Consumer Protection",
+    "private": "not-stated",
+    "note": ""
+   },
+   "sector": "business"
+  },
+  {
+   "id": "ut-hb276",
+   "jurisdiction": "UT",
+   "level": "state",
+   "instrument_type": "statute",
+   "title": "Digital Voyeurism Prevention Act and Digital Content Provenance Standards Act",
+   "bill": "HB 276 (2026), Artificial Intelligence Modifications",
+   "citation": "Utah Code Title 13, Chapters 72b and 72c; § 63A-16-215; amends § 13-2-1",
+   "session_law": "",
+   "status": "enacted",
+   "action": {
+    "type": "signed",
+    "by": "Governor",
+    "date": "2026-03-24"
+   },
+   "effective": [
+    {
+     "date": "2027-01-01",
+     "scope": "The act",
+     "clause": "HB 276, § 21",
+     "quote": "This bill takes effect on January 1, 2027."
+    },
+    {
+     "date": "2028-01-01",
+     "scope": "Capture device manufacturer disclosures",
+     "clause": "§ 13-72c-202(4)",
+     "quote": "applies to any capture device a capture device manufacturer produces for sale in the state on or after January 1, 2028"
+    }
+   ],
+   "subjects": [
+    "content-provenance",
+    "transparency",
+    "consumer-rights",
+    "litigation"
+   ],
+   "roles": [
+    "developer",
+    "provider",
+    "operator"
+   ],
+   "summary": "Two acts in one bill: AI services may not generate intimate images of a person without verified consent, and platforms must run takedown procedures. Large platforms must display provenance data, and large generative AI providers must embed disclosures in AI images, video and audio.",
+   "sources": [
+    {
+     "label": "HB 276 bill page",
+     "kind": "bill_page",
+     "url": "https://le.utah.gov/~2026/bills/static/HB0276.html"
+    },
+    {
+     "label": "HB 276 status data (Governor signed 3/24/2026)",
+     "kind": "bill_page",
+     "url": "https://le.utah.gov/data/2026GS/HB0276.json"
+    },
+    {
+     "label": "HB 276 enrolled text (effective date is § 21)",
+     "kind": "signed_act",
+     "url": "https://le.utah.gov/Session/2026/bills/enrolled/HB0276.pdf"
+    }
+   ],
+   "relations": {},
+   "last_verified": "2026-11-30",
+   "enforcement": {
+    "government": "yes",
+    "government_by": "Division of Consumer Protection",
+    "private": "yes",
+    "note": "For AI-generated intimate images"
+   },
+   "sector": "business"
+  },
+  {
+   "id": "ut-sb256",
+   "jurisdiction": "UT",
+   "level": "state",
+   "instrument_type": "statute",
+   "title": "Identity Protection Modifications (AI likeness and defamation)",
+   "bill": "SB 256 (2026)",
+   "citation": "Utah Code §§ 45-2-3.5, 45-2-14 (enacted); §§ 45-3-2 to 45-3-7 (amended)",
+   "session_law": "",
+   "status": "in-effect",
+   "action": {
+    "type": "signed",
+    "by": "Governor",
+    "date": "2026-03-26"
+   },
+   "effective": [
+    {
+     "date": "2026-05-06",
+     "scope": "The act",
+     "clause": "SB 256, § 9",
+     "quote": "This bill takes effect on May 6, 2026."
+    }
+   ],
+   "subjects": [
+    "consumer-rights",
+    "litigation"
+   ],
+   "roles": [
+    "developer",
+    "deployer"
+   ],
+   "summary": "Makes AI or digital creation no defense to defamation and sets a notice-and-removal process for digitally created content. Gives each person an exclusive, licensable right to their picture, likeness and voice, including AI recreations, lasting 70 years after death.",
+   "sources": [
+    {
+     "label": "SB 256 bill page",
+     "kind": "bill_page",
+     "url": "https://le.utah.gov/~2026/bills/static/SB0256.html"
+    },
+    {
+     "label": "SB 256 status data (Governor signed 3/26/2026)",
+     "kind": "bill_page",
+     "url": "https://le.utah.gov/data/2026GS/SB0256.json"
+    },
+    {
+     "label": "SB 256 enrolled text (effective date is § 9)",
+     "kind": "signed_act",
+     "url": "https://le.utah.gov/Session/2026/bills/enrolled/SB0256.pdf"
+    }
+   ],
+   "relations": {},
+   "last_verified": "2026-11-30",
+   "enforcement": {
+    "government": "not-stated",
+    "government_by": "",
+    "private": "yes",
+    "note": ""
+   },
+   "sector": "business"
+  },
+  {
+   "id": "us-ftc-ai-accuracy-statement",
+   "jurisdiction": "US",
+   "level": "federal",
+   "instrument_type": "guidance",
+   "title": "Policy Statement Concerning the Suppression of Accuracy in Artificial Intelligence Systems (proposed)",
+   "bill": "",
+   "citation": "91 Fed. Reg. 41638 (July 7, 2026); FTC File No. P264200; Docket FTC-2026-0859",
+   "session_law": "",
+   "status": "pending",
+   "action": {
+    "type": "proposed",
+    "by": "Federal Trade Commission",
+    "date": "2026-07-01"
+   },
+   "effective": [
+    {
+     "date": null,
+     "scope": "The policy statement (proposed; no effective date)",
+     "clause": "91 FR 41638, ACTION line",
+     "quote": "Proposed policy statement; request for comments."
+    },
+    {
+     "date": "2026-07-31",
+     "scope": "Comment deadline",
+     "clause": "91 FR 41638, DATES",
+     "quote": "Comments must be received on or before Friday, July 31, 2026."
+    }
+   ],
+   "subjects": [
+    "federal-preemption",
+    "transparency",
+    "consumer-rights"
+   ],
+   "roles": [
+    "developer",
+    "provider"
+   ],
+   "summary": "A proposed FTC policy statement issued under EO 14365. It says steering AI outputs toward goals users did not ask for, without clear disclosure, is likely deceptive, even when done to comply with a state law, and names Colorado's AI Act.",
+   "sources": [
+    {
+     "label": "Federal Register notice, 91 FR 41638",
+     "kind": "register",
+     "url": "https://www.federalregister.gov/documents/2026/07/07/2026-13628/policy-statement-concerning-the-suppression-of-accuracy-in-artificial-intelligence-systems"
+    },
+    {
+     "label": "Full text",
+     "kind": "rule_text",
+     "url": "https://www.federalregister.gov/documents/full_text/text/2026/07/07/2026-13628.txt"
+    },
+    {
+     "label": "FTC press release (July 1, 2026; vote 2-0)",
+     "kind": "agency_page",
+     "url": "https://www.ftc.gov/news-events/news/press-releases/2026/07/ftc-seeks-public-comment-policy-statement-addressing-ai-accuracy"
+    },
+    {
+     "label": "FTC public comment page (no final action listed)",
+     "kind": "agency_page",
+     "url": "https://www.ftc.gov/policy/public-comments/policy-statement-concerning-suppression-accuracy-artificial-intelligence-systems"
+    }
+   ],
+   "relations": {
+    "implements": [
+     "us-eo-14365"
+    ],
+    "targets": [
+     "co-sb26-189",
+     "co-sb24-205"
+    ]
+   },
+   "last_verified": "2026-11-30",
+   "enforcement": {
+    "government": "n/a",
+    "government_by": "",
+    "private": "n/a",
+    "note": ""
+   },
+   "sector": "business"
+  },
+  {
+   "id": "us-doj-ai-litigation-task-force",
+   "jurisdiction": "US",
+   "level": "federal",
+   "instrument_type": "guidance",
+   "title": "Artificial Intelligence Litigation Task Force (Attorney General memorandum)",
+   "bill": "",
+   "citation": "Memorandum for All Department of Justice Employees, Jan. 9, 2026; merged into the DOJ Super Intelligence Task Force by AG memorandum of Oct. 13, 2026",
+   "session_law": "",
+   "status": "superseded",
+   "action": {
+    "type": "established",
+    "by": "U.S. Attorney General",
+    "date": "2026-01-09"
+   },
+   "effective": [
+    {
+     "date": "2026-01-09",
+     "scope": "Task Force established",
+     "clause": "AG memorandum of Jan. 9, 2026, para. 1",
+     "quote": "I am hereby \"establish[ing] an AI Litigation Task Force (Task Force) whose sole responsibility shall be to challenge State AI laws"
+    },
+    {
+     "date": "2026-10-13",
+     "scope": "Task Force merged into DOJ-SITF",
+     "clause": "AG memorandum of Oct. 13, 2026, n.3",
+     "quote": "shall cease to operate as a separate body and is hereby merged into the DOJ-SITF"
+    }
+   ],
+   "subjects": [
+    "federal-preemption",
+    "litigation"
+   ],
+   "roles": [],
+   "summary": "The DOJ task force created under EO 14365 to challenge state AI laws on commerce, preemption or other grounds. In October 2026 it was merged into a broader DOJ Super Intelligence Task Force, which took over its matters.",
+   "sources": [
+    {
+     "label": "AG memorandum establishing the Task Force (Jan. 9, 2026)",
+     "kind": "agency_page",
+     "url": "https://www.justice.gov/ag/media/1422986/dl?inline="
+    },
+    {
+     "label": "AG memorandum creating DOJ-SITF and merging the Task Force (Oct. 13, 2026)",
+     "kind": "agency_page",
+     "url": "https://www.justice.gov/opa/media/1470291/dl?inline="
+    },
+    {
+     "label": "U.S. Complaint in Intervention, X.AI LLC v. Weiser (Apr. 24, 2026)",
+     "kind": "complaint",
+     "url": "https://www.justice.gov/crt/media/1437846/dl"
+    },
+    {
+     "label": "DOJ press release on the Colorado intervention (Apr. 24, 2026)",
+     "kind": "agency_page",
+     "url": "https://www.justice.gov/opa/pr/justice-department-intervenes-xai-lawsuit-challenging-colorados-algorithmic-discrimination"
+    }
+   ],
+   "relations": {
+    "implements": [
+     "us-eo-14365"
+    ],
+    "superseded_by": [
+     "DOJ Super Intelligence Task Force (AG memo, Oct. 13, 2026)",
+     "us-doj-super-intelligence-task-force"
+    ],
+    "related": [
+     "us-dcolo-xai-v-weiser"
+    ]
+   },
+   "last_verified": "2026-11-30",
+   "enforcement": {
+    "government": "n/a",
+    "government_by": "",
+    "private": "n/a",
+    "note": ""
+   },
+   "sector": "government"
+  },
+  {
+   "id": "us-take-it-down-act",
+   "jurisdiction": "US",
+   "level": "federal",
+   "instrument_type": "statute",
+   "title": "TAKE IT DOWN Act (Tools to Address Known Exploitation by Immobilizing Technological Deepfakes on Websites and Networks Act)",
+   "bill": "S. 146 (119th Congress)",
+   "citation": "47 U.S.C. 223(h); 47 U.S.C. 223a note",
+   "session_law": "Pub. L. 119-12, 139 Stat. 55",
+   "status": "in-effect",
+   "action": {
+    "type": "signed",
+    "by": "President",
+    "date": "2025-05-19"
+   },
+   "effective": [
+    {
+     "date": "2025-05-19",
+     "scope": "Criminal prohibitions (§ 2); the act contains no separate effective-date clause",
+     "clause": "Pub. L. 119-12, approval line",
+     "quote": "Approved May 19, 2025."
+    },
+    {
+     "date": "2026-05-19",
+     "scope": "Covered platforms must have a notice-and-removal process (§ 3)",
+     "clause": "Pub. L. 119-12, § 3(a)(1)(A)",
+     "quote": "Not later than 1 year after the date of enactment of this Act, a covered platform shall establish a process"
+    }
+   ],
+   "subjects": [
+    "content-provenance",
+    "minors",
+    "privacy"
+   ],
+   "roles": [
+    "provider"
+   ],
+   "summary": "Makes it a federal crime to knowingly publish nonconsensual intimate images, including AI-generated deepfakes. Covered platforms must offer a removal process and take down reported images, and known copies, within 48 hours; platform duties apply since May 19, 2026.",
+   "sources": [
+    {
+     "label": "Bill page, S. 146",
+     "kind": "bill_page",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/146"
+    },
+    {
+     "label": "Public Law 119-12 (enacted text, with legislative history)",
+     "kind": "session_law",
+     "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm"
+    }
+   ],
+   "relations": {},
+   "last_verified": "2026-11-30",
+   "enforcement": {
+    "government": "yes",
+    "government_by": "Department of Justice; Federal Trade Commission",
+    "private": "no",
+    "note": ""
+   },
+   "sector": "business"
+  },
+  {
+   "id": "us-hr7757-kids-act",
+   "jurisdiction": "US",
+   "level": "federal",
+   "instrument_type": "bill",
+   "title": "Kids Internet and Digital Safety Act (KIDS Act), including Title IV, SAFE BOTs Act",
+   "bill": "H.R. 7757 (119th Congress)",
+   "citation": "H.R. 7757, 119th Cong. (engrossed in House)",
+   "session_law": "",
+   "status": "pending",
+   "action": {
+    "type": "passed-chamber",
+    "by": "U.S. House of Representatives",
+    "date": "2026-06-29"
+   },
+   "effective": [
+    {
+     "date": null,
+     "scope": "The act, if enacted, except as otherwise provided",
+     "clause": "H.R. 7757 (engrossed), § 706",
+     "quote": "this Act shall take effect on the date that is 1 year after the date of the enactment of this Act"
+    }
+   ],
+   "subjects": [
+    "chatbots",
+    "minors",
+    "federal-preemption"
+   ],
+   "roles": [
+    "provider"
+   ],
+   "summary": "A broad child online safety bill that passed the House in June 2026 and is pending in the Senate. Its chatbot title would require AI and crisis-line disclosures for known minors, break reminders, and policies on harmful content.",
+   "sources": [
+    {
+     "label": "Bill page, H.R. 7757",
+     "kind": "bill_page",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/7757"
+    },
+    {
+     "label": "Engrossed text (passed House June 29, 2026)",
+     "kind": "bill_text",
+     "url": "https://www.congress.gov/119/bills/hr7757/BILLS-119hr7757eh.htm"
+    }
+   ],
+   "relations": {},
+   "last_verified": "2026-11-30",
+   "enforcement": {
+    "government": "yes",
+    "government_by": "Federal Trade Commission; state attorneys general",
+    "private": "not-stated",
+    "note": "Pending bill"
+   },
+   "sector": "business"
+  },
+  {
+   "id": "ca-sb951",
+   "jurisdiction": "CA",
+   "level": "state",
+   "instrument_type": "statute",
+   "title": "Employment: Technological Displacement: Notice",
+   "bill": "SB 951 (2026)",
+   "citation": "Cal. Lab. Code §§ 1400.5, 1401 (amended); § 1402.7 (added, repealed Jan. 1, 2029)",
+   "session_law": "Stats. 2026, ch. 860",
+   "status": "enacted",
+   "action": {
+    "type": "signed",
+    "by": "Governor",
+    "date": "2026-09-30"
+   },
+   "effective": [
+    {
+     "date": "2027-01-01",
+     "scope": "The act takes effect (no special effective-date clause)",
+     "clause": "Cal. Const. art. IV, § 8(c)(1)",
+     "quote": "a statute enacted at a regular session shall go into effect on January 1 next following a 90-day period"
+    },
+    {
+     "date": "2028-01-01",
+     "scope": "Employment Development Department report to the Legislature on AI's effects on hiring",
+     "clause": "Lab. Code § 1402.7(b)",
+     "quote": "On or before January 1, 2028, the Employment Development Department shall submit to the Legislature a report"
+    },
+    {
+     "date": "2029-01-01",
+     "scope": "Repeal of the reporting section (§ 1402.7)",
+     "clause": "Lab. Code § 1402.7(e)",
+     "quote": "This section shall remain in effect only until January 1, 2029, and as of that date is repealed."
+    }
+   ],
+   "subjects": [
+    "employment",
+    "transparency"
+   ],
+   "roles": [
+    "employer"
+   ],
+   "summary": "Amends the Cal/WARN Act so that layoff, relocation, or closure notices caused wholly or substantially by AI or other automated technology must say so and describe affected positions, automated job functions, and technology. The state must publish notice summaries and report on AI and hiring.",
+   "sources": [
+    {
+     "label": "Bill history",
+     "kind": "bill_page",
+     "url": "https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202520260SB951"
+    },
+    {
+     "label": "Chaptered text (Ch. 860, Stats. 2026)",
+     "kind": "signed_act",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB951"
+    },
+    {
+     "label": "Governor's release listing the signing (Sept. 30, 2026)",
+     "kind": "governor_action",
+     "url": "https://www.gov.ca.gov/2026/09/30/californias-nation-leading-ai-framework-just-got-stronger-governor-newsom-signs-more-first-in-the-nation-worker-protections-and-more/"
+    },
+    {
+     "label": "Lab. Code § 1404 (existing Cal/WARN civil action)",
+     "kind": "code",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=1404."
+    },
+    {
+     "label": "Cal. Const. art. IV, § 8 (default effective date)",
+     "kind": "code",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CONS&sectionNum=SEC.%208.&article=IV"
+    }
+   ],
+   "relations": {
+    "related": [
+     "ca-sb947"
+    ]
+   },
+   "last_verified": "2026-11-30",
+   "enforcement": {
+    "government": "yes",
+    "government_by": "Local governments (civil action, Lab. Code § 1404)",
+    "private": "yes",
+    "note": "Existing Cal/WARN remedies; no new remedy added"
+   },
+   "sector": "business"
+  },
+  {
+   "id": "ca-ab1883",
+   "jurisdiction": "CA",
+   "level": "state",
+   "instrument_type": "statute",
+   "title": "Workplace Surveillance Tools",
+   "bill": "AB 1883 (2026)",
+   "citation": "Cal. Lab. Code §§ 1580 to 1583",
+   "session_law": "Stats. 2026, ch. 853",
+   "status": "enacted",
+   "action": {
+    "type": "signed",
+    "by": "Governor",
+    "date": "2026-09-30"
+   },
+   "effective": [
+    {
+     "date": "2027-01-01",
+     "scope": "The act takes effect (no special effective-date clause)",
+     "clause": "Cal. Const. art. IV, § 8(c)(1)",
+     "quote": "a statute enacted at a regular session shall go into effect on January 1 next following a 90-day period"
+    }
+   ],
+   "subjects": [
+    "employment",
+    "privacy"
+   ],
+   "roles": [
+    "employer"
+   ],
+   "summary": "Bars employers, including public employers and labor contractors, from using workplace surveillance tools that use artificial intelligence to recognize or predict employees' emotional states or to collect neural data. Safety uses outside those limits are allowed, and certain federal aerospace and defense work is exempt.",
+   "sources": [
+    {
+     "label": "Bill history",
+     "kind": "bill_page",
+     "url": "https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202520260AB1883"
+    },
+    {
+     "label": "Chaptered text (Ch. 853, Stats. 2026)",
+     "kind": "signed_act",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1883"
+    },
+    {
+     "label": "Governor's release listing the signing (Sept. 30, 2026)",
+     "kind": "governor_action",
+     "url": "https://www.gov.ca.gov/2026/09/30/californias-nation-leading-ai-framework-just-got-stronger-governor-newsom-signs-more-first-in-the-nation-worker-protections-and-more/"
+    },
+    {
+     "label": "Governor's signing message (AB 1331 and AB 1883)",
+     "kind": "governor_action",
+     "url": "https://www.gov.ca.gov/wp-content/uploads/2026/09/SIGN-msg-AB-1883.pdf"
+    },
+    {
+     "label": "Cal. Const. art. IV, § 8 (default effective date)",
+     "kind": "code",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CONS&sectionNum=SEC.%208.&article=IV"
+    }
+   ],
+   "relations": {
+    "related": [
+     "ca-sb947"
+    ]
+   },
+   "last_verified": "2026-11-30",
+   "enforcement": {
+    "government": "yes",
+    "government_by": "Labor Commissioner; public prosecutors",
+    "private": "limited",
+    "note": "§ 1582(d)(2) lets an employee recover the penalty; no express employee action"
+   },
+   "sector": "both"
+  },
+  {
+   "id": "ca-ab1979",
+   "jurisdiction": "CA",
+   "level": "state",
+   "instrument_type": "statute",
+   "title": "Health Care Services: Artificial Intelligence (Clinical Judgment and Health Care Chatbots)",
+   "bill": "AB 1979 (2026)",
+   "citation": "Cal. Bus. & Prof. Code § 22758.5 (added); Cal. Civ. Code §§ 56.05, 56.06 (amended)",
+   "session_law": "Stats. 2026, ch. 854",
+   "status": "enacted",
+   "action": {
+    "type": "signed",
+    "by": "Governor",
+    "date": "2026-09-30"
+   },
+   "effective": [
+    {
+     "date": "2027-01-01",
+     "scope": "The act takes effect (no special effective-date clause)",
+     "clause": "Cal. Const. art. IV, § 8(c)(1)",
+     "quote": "a statute enacted at a regular session shall go into effect on January 1 next following a 90-day period"
+    }
+   ],
+   "subjects": [
+    "consequential-decisions",
+    "chatbots",
+    "privacy"
+   ],
+   "roles": [
+    "deployer",
+    "provider"
+   ],
+   "summary": "Requires health facilities, clinics, and physician offices to protect clinicians' independent judgment when AI decision support informs care, and bars them from using AI to perform licensed clinical functions or direct unlicensed staff. Consumer health chatbot businesses also fall under California's medical confidentiality law.",
+   "sources": [
+    {
+     "label": "Bill history",
+     "kind": "bill_page",
+     "url": "https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202520260AB1979"
+    },
+    {
+     "label": "Chaptered text (Ch. 854, Stats. 2026)",
+     "kind": "signed_act",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1979"
+    },
+    {
+     "label": "Governor's release listing the signing (Sept. 30, 2026)",
+     "kind": "governor_action",
+     "url": "https://www.gov.ca.gov/2026/09/30/californias-nation-leading-ai-framework-just-got-stronger-governor-newsom-signs-more-first-in-the-nation-worker-protections-and-more/"
+    },
+    {
+     "label": "Civ. Code § 56.36 (CMIA penalties and actions)",
+     "kind": "code",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=56.36."
+    },
+    {
+     "label": "Cal. Const. art. IV, § 8 (default effective date)",
+     "kind": "code",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CONS&sectionNum=SEC.%208.&article=IV"
+    }
+   ],
+   "relations": {
+    "related": [
+     "ca-sb503"
+    ]
+   },
+   "last_verified": "2026-11-30",
+   "enforcement": {
+    "government": "yes",
+    "government_by": "Medical Board; Osteopathic Medical Board; other licensing boards; Attorney General and local prosecutors (CMIA)",
+    "private": "yes",
+    "note": "CMIA actions for chatbot businesses only"
+   },
+   "sector": "business"
+  },
+  {
+   "id": "ca-sb503",
+   "jurisdiction": "CA",
+   "level": "state",
+   "instrument_type": "statute",
+   "title": "Health Care Services: Artificial Intelligence (Clinical Decision Support Bias)",
+   "bill": "SB 503 (2025 to 2026)",
+   "citation": "Cal. Bus. & Prof. Code § 22758",
+   "session_law": "Stats. 2026, ch. 857",
+   "status": "enacted",
+   "action": {
+    "type": "signed",
+    "by": "Governor",
+    "date": "2026-09-30"
+   },
+   "effective": [
+    {
+     "date": "2027-01-01",
+     "scope": "The act takes effect (no special effective-date clause)",
+     "clause": "Cal. Const. art. IV, § 8(c)(1)",
+     "quote": "a statute enacted at a regular session shall go into effect on January 1 next following a 90-day period"
+    }
+   ],
+   "subjects": [
+    "algorithmic-discrimination",
+    "consequential-decisions",
+    "transparency"
+   ],
+   "roles": [
+    "developer",
+    "deployer"
+   ],
+   "summary": "Requires developers and health care deployers of AI clinical decision support systems to make reasonable efforts to identify and reduce known or foreseeable risks of biased impacts. Developers must give deployers documentation on uses, training data, evaluation, and risks; deployers must monitor identified systems.",
+   "sources": [
+    {
+     "label": "Bill history",
+     "kind": "bill_page",
+     "url": "https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202520260SB503"
+    },
+    {
+     "label": "Chaptered text (Ch. 857, Stats. 2026)",
+     "kind": "signed_act",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB503"
+    },
+    {
+     "label": "Governor's release listing the signing (Sept. 30, 2026)",
+     "kind": "governor_action",
+     "url": "https://www.gov.ca.gov/2026/09/30/californias-nation-leading-ai-framework-just-got-stronger-governor-newsom-signs-more-first-in-the-nation-worker-protections-and-more/"
+    },
+    {
+     "label": "Cal. Const. art. IV, § 8 (default effective date)",
+     "kind": "code",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CONS&sectionNum=SEC.%208.&article=IV"
+    }
+   ],
+   "relations": {
+    "related": [
+     "ca-ab1979"
+    ]
+   },
+   "last_verified": "2026-11-30",
+   "enforcement": {
+    "government": "not-stated",
+    "government_by": "",
+    "private": "not-stated",
+    "note": "No enforcement provision in the act"
+   },
+   "sector": "business"
+  },
+  {
+   "id": "ny-s9408a",
+   "jurisdiction": "NY",
+   "level": "state",
+   "instrument_type": "statute",
+   "title": "Prohibition on Chatbot Toys",
+   "bill": "S9408-A / A11144-B (2026)",
+   "citation": "N.Y. Gen. Bus. Law art. 48, §§ 1800 to 1802 (as added by S9408-A)",
+   "session_law": "L. 2026, ch. 416",
+   "status": "enacted",
+   "action": {
+    "type": "signed",
+    "by": "Governor",
+    "date": "2026-11-24"
+   },
+   "effective": [
+    {
+     "date": "2027-02-22",
+     "scope": "Article 48 (chatbot toy ban and Attorney General enforcement)",
+     "clause": "S9408-A, § 2",
+     "quote": "This act shall take effect on the ninetieth day after it shall have become a law"
+    },
+    {
+     "date": "2032-02-22",
+     "scope": "Article 48 expires (sunset)",
+     "clause": "S9408-A, § 2",
+     "quote": "shall expire and be deemed repealed 5 years after such effective date"
+    }
+   ],
+   "subjects": [
+    "chatbots",
+    "minors"
+   ],
+   "roles": [
+    "operator",
+    "provider"
+   ],
+   "summary": "Bars making, distributing, holding for sale, or selling chatbot toys in New York, meaning children's toys with an embedded or integrated AI companion. The Attorney General may sue operators for injunctions and civil penalties of up to $15,000 per day per violation.",
+   "enforcement": {
+    "government": "yes",
+    "government_by": "Attorney General",
+    "private": "not-stated",
+    "note": "Penalties up to $15,000 per day per violation"
+   },
+   "sources": [
+    {
+     "label": "S9408 bill summary and actions, NY Assembly (signed chap. 416, approval memo 14, Nov. 24, 2026)",
+     "kind": "bill_page",
+     "url": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S09408&term=2025&Summary=Y&Actions=Y&Memo=Y"
+    },
+    {
+     "label": "S9408-A bill text (passed both houses; effective-date clause is § 2)",
+     "kind": "signed_act",
+     "url": "https://legislation.nysenate.gov/pdf/bills/2025/S9408A"
+    }
+   ],
+   "relations": {
+    "related": [
+     "ny-gbl-art47",
+     "ny-s9051b"
+    ]
+   },
+   "last_verified": "2026-11-30",
+   "sector": "business"
+  },
+  {
+   "id": "il-hb3178",
+   "jurisdiction": "IL",
+   "level": "state",
+   "instrument_type": "statute",
+   "title": "Digital Voice and Likeness Protection Act: Digital Replica Contract Terms (2025 Amendment)",
+   "bill": "HB 3178 (104th General Assembly)",
+   "citation": "815 ILCS 550/10",
+   "session_law": "Public Act 104-0282",
+   "status": "in-effect",
+   "action": {
+    "type": "signed",
+    "by": "Governor",
+    "date": "2025-08-15"
+   },
+   "effective": [
+    {
+     "date": "2026-01-01",
+     "scope": "The Act (amended § 10 of the Digital Voice and Likeness Protection Act)",
+     "clause": "Public Act 104-0282, § 99",
+     "quote": "This Act takes effect January 1, 2026."
+    }
+   ],
+   "subjects": [
+    "consumer-rights",
+    "content-provenance"
+   ],
+   "roles": [
+    "deployer"
+   ],
+   "summary": "Narrows the 2024 Digital Voice and Likeness Protection Act: a services contract term allowing a digital replica of a person, without a specific description of uses or counsel or union representation, is unenforceable only for performances fixed from January 1, 2026. It adds exceptions.",
+   "enforcement": {
+    "government": "not-stated",
+    "government_by": "",
+    "private": "n/a",
+    "note": "Makes contract terms unenforceable; no penalty or enforcer stated"
+   },
+   "sources": [
+    {
+     "label": "HB 3178 bill status and actions (ILGA, 104th GA)",
+     "kind": "bill_page",
+     "url": "https://www.ilga.gov/ftp/legislation/104/BillStatus/HTML/10400HB3178.html"
+    },
+    {
+     "label": "Public Act 104-0282 (enrolled text; effective-date clause is § 99)",
+     "kind": "signed_act",
+     "url": "https://www.ilga.gov/Documents/Legislation/PublicActs/104/PDF/104-0282.pdf"
+    },
+    {
+     "label": "Public Act 104-0282 page",
+     "kind": "session_law",
+     "url": "https://www.ilga.gov/Legislation/PublicActs/View/104-0282"
+    },
+    {
+     "label": "Public Act 103-0830 (original Digital Voice and Likeness Protection Act, 2024)",
+     "kind": "session_law",
+     "url": "https://www.ilga.gov/Documents/Legislation/PublicActs/103/PDF/103-0830.pdf"
+    }
+   ],
+   "relations": {
+    "amends": [
+     "P.A. 103-0830 (HB 4762, 2024), Digital Voice and Likeness Protection Act"
+    ]
+   },
+   "last_verified": "2026-11-30",
+   "sector": "business"
+  },
+  {
+   "id": "il-hb1859",
+   "jurisdiction": "IL",
+   "level": "state",
+   "instrument_type": "statute",
+   "title": "Public Community College Act: Use of Artificial Intelligence in Instruction",
+   "bill": "HB 1859 (104th General Assembly)",
+   "citation": "110 ILCS 805/3-29.28",
+   "session_law": "Public Act 104-0201",
+   "status": "in-effect",
+   "action": {
+    "type": "signed",
+    "by": "Governor",
+    "date": "2025-08-15"
+   },
+   "effective": [
+    {
+     "date": "2026-01-01",
+     "scope": "The Act (new § 3-29.28)",
+     "clause": "No effective-date section in the Act; default date under 5 ILCS 75/1(a) (bill passed May 30, 2025); ILGA bill status lists the date",
+     "quote": "shall become effective on January 1 of the following year, or upon its becoming a law, whichever is later"
+    }
+   ],
+   "subjects": [
+    "government-use"
+   ],
+   "roles": [
+    "deployer"
+   ],
+   "summary": "Requires each Illinois community college board to have every course taught by a faculty member meeting state qualification rules. A course may not use AI as the sole source of instruction in place of a faculty member, though faculty may use AI to augment instruction.",
+   "enforcement": {
+    "government": "not-stated",
+    "government_by": "",
+    "private": "not-stated",
+    "note": "No enforcement provision"
+   },
+   "sources": [
+    {
+     "label": "HB 1859 bill status and actions (ILGA, 104th GA; lists effective date January 1, 2026)",
+     "kind": "bill_page",
+     "url": "https://www.ilga.gov/ftp/legislation/104/BillStatus/HTML/10400HB1859.html"
+    },
+    {
+     "label": "Public Act 104-0201 (enrolled text)",
+     "kind": "signed_act",
+     "url": "https://www.ilga.gov/Documents/Legislation/PublicActs/104/PDF/104-0201.pdf"
+    },
+    {
+     "label": "Public Act 104-0201 page (Effective Date: 1/1/2026)",
+     "kind": "session_law",
+     "url": "https://www.ilga.gov/Legislation/PublicActs/View/104-0201"
+    },
+    {
+     "label": "Effective Date of Laws Act, 5 ILCS 75/1",
+     "kind": "code",
+     "url": "https://www.ilga.gov/legislation/ilcs/fulltext?DocName=000500750K1"
+    }
+   ],
+   "relations": {
+    "related": [
+     "il-hb3773"
+    ]
+   },
+   "last_verified": "2026-11-30",
+   "sector": "government"
+  },
+  {
+   "id": "tx-sb815",
+   "jurisdiction": "TX",
+   "level": "state",
+   "instrument_type": "statute",
+   "title": "Automated Decision Systems in Health Utilization Review",
+   "bill": "SB 815 (89th Leg., R.S.)",
+   "citation": "Tex. Ins. Code § 4201.002(1), (1-a) to (1-c); § 4201.156; § 4201.303(a)",
+   "session_law": "",
+   "status": "in-effect",
+   "action": {
+    "type": "signed",
+    "by": "Governor",
+    "date": "2025-06-20"
+   },
+   "effective": [
+    {
+     "date": "2025-09-01",
+     "scope": "The act",
+     "clause": "SB 815, § 5",
+     "quote": "This Act takes effect September 1, 2025."
+    },
+    {
+     "date": "2026-01-01",
+     "scope": "Applies to utilization review for health benefit plans delivered, issued for delivery, or renewed on or after this date",
+     "clause": "SB 815, § 4",
+     "quote": "applies only to utilization review conducted for a health benefit plan delivered, issued for delivery, or renewed on or after January 1, 2026"
+    }
+   ],
+   "subjects": [
+    "consequential-decisions",
+    "transparency"
+   ],
+   "roles": [
+    "deployer"
+   ],
+   "summary": "Bars health utilization review agents from using an automated decision system, including AI, to make an adverse determination wholly or partly; administrative support and fraud detection uses stay allowed. The insurance commissioner may audit that use, and adverse determination notices must describe the screening criteria.",
+   "sources": [
+    {
+     "label": "Bill history (signed June 20, 2025; effective 9/1/25)",
+     "kind": "bill_page",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB815"
+    },
+    {
+     "label": "Enrolled text (effective-date clause is § 5; application clause is § 4)",
+     "kind": "signed_act",
+     "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB00815F.htm"
+    }
+   ],
+   "relations": {},
+   "last_verified": "2026-11-30",
+   "enforcement": {
+    "government": "yes",
+    "government_by": "Commissioner of Insurance (TDI)",
+    "private": "not-stated",
+    "note": "Audit power in § 4201.156(b)"
+   },
+   "sector": "business"
+  },
+  {
+   "id": "tx-sb1188",
+   "jurisdiction": "TX",
+   "level": "state",
+   "instrument_type": "statute",
+   "title": "Electronic Health Records Act (AI use by health care practitioners)",
+   "bill": "SB 1188 (89th Leg., R.S.)",
+   "citation": "Tex. Health & Safety Code ch. 183 (§§ 183.001 to 183.012); AI provision is § 183.005",
+   "session_law": "",
+   "status": "in-effect",
+   "action": {
+    "type": "signed",
+    "by": "Governor",
+    "date": "2025-06-20"
+   },
+   "effective": [
+    {
+     "date": "2025-09-01",
+     "scope": "The act; ch. 183 applies to electronic health records prepared on or after this date (§ 2(a))",
+     "clause": "SB 1188, § 4",
+     "quote": "This Act takes effect September 1, 2025."
+    },
+    {
+     "date": "2026-01-01",
+     "scope": "U.S. storage and access duties in § 183.002, for all records regardless of when prepared",
+     "clause": "SB 1188, § 2(b)",
+     "quote": "applies to the storage of an electronic health record on or after January 1, 2026"
+    }
+   ],
+   "subjects": [
+    "transparency",
+    "privacy"
+   ],
+   "roles": [
+    "provider"
+   ],
+   "summary": "Sets Texas electronic health record duties, including U.S. storage, need-based access, and parental access to minors' records. Practitioners may use AI for diagnosis and treatment recommendations within their license if they review all AI-created records under Texas Medical Board standards, and must tell patients.",
+   "sources": [
+    {
+     "label": "Bill history (signed June 20, 2025; effective 9/1/25)",
+     "kind": "bill_page",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB1188"
+    },
+    {
+     "label": "Enrolled text (AI provision is § 183.005; effective-date clause is § 4)",
+     "kind": "signed_act",
+     "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01188F.htm"
+    }
+   ],
+   "relations": {},
+   "last_verified": "2026-11-30",
+   "enforcement": {
+    "government": "yes",
+    "government_by": "Attorney General; HHSC; licensing agencies",
+    "private": "not-stated",
+    "note": "AG injunctions and civil penalties up to $250,000 (§ 183.011)"
+   },
+   "sector": "business"
+  },
+  {
+   "id": "us-doj-super-intelligence-task-force",
+   "jurisdiction": "US",
+   "level": "federal",
+   "instrument_type": "guidance",
+   "title": "Department of Justice Super Intelligence Task Force (Attorney General memorandum)",
+   "bill": "",
+   "citation": "Memorandum for All Component Heads and U.S. Attorneys, Oct. 13, 2026",
+   "session_law": "",
+   "status": "in-effect",
+   "action": {
+    "type": "established",
+    "by": "U.S. Attorney General",
+    "date": "2026-10-13"
+   },
+   "effective": [
+    {
+     "date": "2026-10-13",
+     "scope": "DOJ-SITF established; AI Litigation Task Force merged into it",
+     "clause": "AG memorandum of Oct. 13, 2026, para. 1 and n.3 (no separate effective date stated; dated Oct. 13, 2026)",
+     "quote": "I hereby establish the Department of Justice Super Intelligence Task Force (DOJ-SITF)."
+    }
+   ],
+   "subjects": [
+    "litigation"
+   ],
+   "roles": [],
+   "summary": "An Attorney General memo creates a DOJ task force, tied to EO 14434, to coordinate criminal and civil enforcement against misuse of super intelligence and draft prosecution and compliance guidance. It absorbs the AI Litigation Task Force and coordinates affirmative civil litigation on super intelligence.",
+   "sources": [
+    {
+     "label": "AG memorandum establishing DOJ-SITF (Oct. 13, 2026)",
+     "kind": "agency_page",
+     "url": "https://www.justice.gov/opa/media/1470291/dl?inline="
+    },
+    {
+     "label": "Executive Order 14434, Inaugurating the Era of Super Intelligence (91 FR 63129)",
+     "kind": "agency_page",
+     "url": "https://www.federalregister.gov/documents/2026/10/02/2026-20321/inaugurating-the-era-of-super-intelligence"
+    }
+   ],
+   "relations": {
+    "supersedes": [
+     "us-doj-ai-litigation-task-force"
+    ],
+    "related": [
+     "Executive Order 14434, Inaugurating the Era of Super Intelligence (Sept. 29, 2026)"
+    ]
+   },
+   "last_verified": "2026-11-30",
+   "enforcement": {
+    "government": "n/a",
+    "government_by": "",
+    "private": "n/a",
+    "note": "Internal management memo; creates no enforceable rights"
+   },
+   "sector": "government"
+  },
+  {
+   "id": "us-s1837-defiance-act",
+   "jurisdiction": "US",
+   "level": "federal",
+   "instrument_type": "bill",
+   "title": "DEFIANCE Act (Disrupt Explicit Forged Images And Non-Consensual Edits Act)",
+   "bill": "S. 1837",
+   "short": "DEFIANCE Act (S. 1837)",
+   "citation": "S. 1837, 119th Cong. (passed Senate); would amend 15 U.S.C. 6851",
+   "session_law": "",
+   "status": "pending",
+   "action": {
+    "type": "passed-chamber",
+    "by": "U.S. Senate (unanimous consent)",
+    "date": "2026-01-13"
+   },
+   "effective": [
+    {
+     "date": null,
+     "scope": "Would take effect on enactment; the bill has no separate effective-date section",
+     "clause": "S. 1837 (engrossed in Senate), no effective-date section",
+     "quote": "Passed the Senate January 13, 2026."
+    }
+   ],
+   "subjects": [
+    "content-provenance",
+    "likeness",
+    "litigation"
+   ],
+   "roles": [],
+   "sector": "business",
+   "summary": "Would let people depicted in sexually explicit AI deepfakes made or shared without consent sue for damages, including $150,000 in liquidated damages ($250,000 if tied to assault, stalking or harassment), fees and takedown orders. Passed the Senate unanimously; awaiting House action.",
+   "enforcement": {
+    "government": "not-stated",
+    "government_by": "",
+    "private": "yes",
+    "note": "Civil action by the person depicted"
+   },
+   "sources": [
+    {
+     "label": "Bill page and actions (congress.gov)",
+     "kind": "bill_page",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1837"
+    },
+    {
+     "label": "Text as passed by the Senate (Jan. 13, 2026)",
+     "kind": "bill_text",
+     "url": "https://www.congress.gov/119/bills/s1837/BILLS-119s1837es.htm"
+    },
+    {
+     "label": "House companion, H.R. 3562 (in committee)",
+     "kind": "bill_page",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/3562"
+    }
+   ],
+   "relations": {},
+   "last_verified": "2026-12-01"
+  }
+ ],
+ "pending_bills": [
+  {
+   "id": "tx-hb1201-2278",
+   "jurisdiction": "TX",
+   "bill": "HB1201",
+   "title": "Relating to required reporting of rogue artificial intelligence incidents; authorizing civil penalties.",
+   "session": "90th Legislature Regular Session",
+   "sponsor": "Salman Bhojani",
+   "status": "Introduced",
+   "last_action": "Filed",
+   "last_action_date": "2026-11-17",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1201",
+   "legiscan_id": 2163682,
+   "change_hash": "1278dfdeab588139e912c359b49ee60c",
+   "promote": false,
+   "first_seen": "2026-11-30",
+   "sector": "business"
+  },
+  {
+   "id": "tx-hb273-2278",
+   "jurisdiction": "TX",
+   "bill": "HB273",
+   "title": "Relating to the use of artificial intelligence by health care providers.",
+   "session": "90th Legislature Regular Session",
+   "sponsor": "Salman Bhojani",
+   "status": "Introduced",
+   "last_action": "Filed",
+   "last_action_date": "2026-11-09",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB273",
+   "legiscan_id": 2162894,
+   "change_hash": "3a839551f03c6add53f54504488f6fb0",
+   "promote": false,
+   "first_seen": "2026-11-30",
+   "sector": "business"
+  },
+  {
+   "id": "tx-hb416-2278",
+   "jurisdiction": "TX",
+   "bill": "HB416",
+   "title": "Relating to a restriction on state agency deployment and use of an artificial intelligence system regarding an employment decision or confidential information.",
+   "session": "90th Legislature Regular Session",
+   "sponsor": "Mary Gonzalez",
+   "status": "Introduced",
+   "last_action": "Filed",
+   "last_action_date": "2026-11-09",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB416",
+   "legiscan_id": 2162606,
+   "change_hash": "41832c782e07952ed745c8976ccd72fd",
+   "promote": false,
+   "first_seen": "2026-11-30",
+   "sector": "government"
+  },
+  {
+   "id": "tx-hb441-2278",
+   "jurisdiction": "TX",
+   "bill": "HB441",
+   "title": "Relating to public school instruction and courses in artificial intelligence system usage.",
+   "session": "90th Legislature Regular Session",
+   "sponsor": "Salman Bhojani",
+   "status": "Introduced",
+   "last_action": "Filed",
+   "last_action_date": "2026-11-09",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB441",
+   "legiscan_id": 2162368,
+   "change_hash": "4f419a710c36347cd7dcb01f7fefbbbe",
+   "promote": false,
+   "first_seen": "2026-11-30",
+   "sector": "government"
+  },
+  {
+   "id": "tx-hb474-2278",
+   "jurisdiction": "TX",
+   "bill": "HB474",
+   "title": "Relating to human oversight and review of decisions and actions involving artificial intelligence systems used by state agencies.",
+   "session": "90th Legislature Regular Session",
+   "sponsor": "Salman Bhojani",
+   "status": "Introduced",
+   "last_action": "Filed",
+   "last_action_date": "2026-11-09",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB474",
+   "legiscan_id": 2162614,
+   "change_hash": "b1ce20df7f430d7f173bb3f562448c27",
+   "promote": false,
+   "first_seen": "2026-11-30",
+   "sector": "government"
+  },
+  {
+   "id": "tx-hb510-2278",
+   "jurisdiction": "TX",
+   "bill": "HB510",
+   "title": "Relating to human oversight and override for certain high-risk artificial intelligence systems; providing a civil penalty.",
+   "session": "90th Legislature Regular Session",
+   "sponsor": "Salman Bhojani",
+   "status": "Introduced",
+   "last_action": "Filed",
+   "last_action_date": "2026-11-09",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB510",
+   "legiscan_id": 2162899,
+   "change_hash": "631d90bc15237d21473afd58c688ebbd",
+   "promote": false,
+   "first_seen": "2026-11-30",
+   "sector": "business"
+  },
+  {
+   "id": "tx-hb561-2278",
+   "jurisdiction": "TX",
+   "bill": "HB561",
+   "title": "Relating to cybersecurity safeguards, required contractual protections, and civil remedies for certain commercial agreements involving artificial intelligence vendors.",
+   "session": "90th Legislature Regular Session",
+   "sponsor": "Salman Bhojani",
+   "status": "Introduced",
+   "last_action": "Filed",
+   "last_action_date": "2026-11-09",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB561",
+   "legiscan_id": 2162088,
+   "change_hash": "17c0a189ced3aed8224b5e4bcf73c870",
+   "promote": false,
+   "first_seen": "2026-11-30",
+   "sector": "business"
+  },
+  {
+   "id": "tx-hb585-2278",
+   "jurisdiction": "TX",
+   "bill": "HB585",
+   "title": "Relating to the requirements for artificial intelligence operations of state agencies, establishing artificial intelligence divisions.",
+   "session": "90th Legislature Regular Session",
+   "sponsor": "Salman Bhojani",
+   "status": "Introduced",
+   "last_action": "Filed",
+   "last_action_date": "2026-11-09",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB585",
+   "legiscan_id": 2162254,
+   "change_hash": "8d6b55debbf6ad73a10598b0356a3401",
+   "promote": false,
+   "first_seen": "2026-11-30",
+   "sector": "government"
+  },
+  {
+   "id": "tx-hb588-2278",
+   "jurisdiction": "TX",
+   "bill": "HB588",
+   "title": "Relating to a health care facility grant program supporting the use of artificial intelligence technology in scanning medical images for cancer detection.",
+   "session": "90th Legislature Regular Session",
+   "sponsor": "Suleman Lalani",
+   "status": "Introduced",
+   "last_action": "Filed",
+   "last_action_date": "2026-11-09",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB588",
+   "legiscan_id": 2161823,
+   "change_hash": "6743e3f1cd407a3fbd8666b0b86f3ba8",
+   "promote": false,
+   "first_seen": "2026-11-30",
+   "sector": "government"
+  },
+  {
+   "id": "tx-hb605-2278",
+   "jurisdiction": "TX",
+   "bill": "HB605",
+   "title": "Relating to the establishment of the Texas Department of Artificial Intelligence and oversight of artificial intelligence systems used by state agencies.",
+   "session": "90th Legislature Regular Session",
+   "sponsor": "Salman Bhojani",
+   "status": "Introduced",
+   "last_action": "Filed",
+   "last_action_date": "2026-11-09",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB605",
+   "legiscan_id": 2162049,
+   "change_hash": "f8a4a2037044d2daf974640cb33314ca",
+   "promote": false,
+   "first_seen": "2026-11-30",
+   "sector": "government"
+  },
+  {
+   "id": "tx-hb625-2278",
+   "jurisdiction": "TX",
+   "bill": "HB625",
+   "title": "Relating to the labeling of artificial intelligence systems by businesses for commercial purposes.",
+   "session": "90th Legislature Regular Session",
+   "sponsor": "Salman Bhojani",
+   "status": "Introduced",
+   "last_action": "Filed",
+   "last_action_date": "2026-11-09",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB625",
+   "legiscan_id": 2162506,
+   "change_hash": "082f8e43e9e48587c2b55dbeb9cbf279",
+   "promote": false,
+   "first_seen": "2026-11-30",
+   "sector": "business"
+  },
+  {
+   "id": "tx-hb914-2278",
+   "jurisdiction": "TX",
+   "bill": "HB914",
+   "title": "Relating to the required disclosure to a consumer that the consumer is interacting with an artificial intelligence system.",
+   "session": "90th Legislature Regular Session",
+   "sponsor": "Suleman Lalani",
+   "status": "Introduced",
+   "last_action": "Filed",
+   "last_action_date": "2026-11-09",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB914",
+   "legiscan_id": 2161904,
+   "change_hash": "d6bbdcb012e8980a664dd066f69ac81c",
+   "promote": false,
+   "first_seen": "2026-11-30",
+   "sector": "business"
+  },
+  {
+   "id": "tx-hb929-2278",
+   "jurisdiction": "TX",
+   "bill": "HB929",
+   "title": "Relating to a disclosure of the use of generative artificial intelligence in certain political advertising; providing a civil penalty.",
+   "session": "90th Legislature Regular Session",
+   "sponsor": "Armin Mizani",
+   "status": "Introduced",
+   "last_action": "Filed",
+   "last_action_date": "2026-11-09",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB929",
+   "legiscan_id": 2161782,
+   "change_hash": "d9a32aa34041c6c745c70149f0020abd",
+   "promote": false,
+   "first_seen": "2026-11-30",
+   "sector": "business"
+  },
+  {
+   "id": "tx-hb950-2278",
+   "jurisdiction": "TX",
+   "bill": "HB950",
+   "title": "Relating to the use of certain algorithmic devices in the determination of residential rental prices.",
+   "session": "90th Legislature Regular Session",
+   "sponsor": "Samantha Lopez-Resendez",
+   "status": "Introduced",
+   "last_action": "Filed",
+   "last_action_date": "2026-11-09",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB950",
+   "legiscan_id": 2162599,
+   "change_hash": "136e667e854d3677ae29fed4b7ea9bf8",
+   "promote": false,
+   "first_seen": "2026-11-30",
+   "sector": "business"
+  },
+  {
+   "id": "tx-sb156-2278",
+   "jurisdiction": "TX",
+   "bill": "SB156",
+   "title": "Relating to the use of certain algorithmic devices in the determination of residential rental prices.",
+   "session": "90th Legislature Regular Session",
+   "sponsor": "Jose Menendez",
+   "status": "Introduced",
+   "last_action": "Filed",
+   "last_action_date": "2026-11-09",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB156",
+   "legiscan_id": 2162636,
+   "change_hash": "f1534e7ff6031ea93b59db46c777319b",
+   "promote": false,
+   "first_seen": "2026-11-30",
+   "sector": "business"
+  },
+  {
+   "id": "tx-sb255-2278",
+   "jurisdiction": "TX",
+   "bill": "SB255",
+   "title": "Relating to the use of certain algorithmic devices in the determination of residential rental prices.",
+   "session": "90th Legislature Regular Session",
+   "sponsor": "Taylor Rehmet, Molly Cook",
+   "status": "Introduced",
+   "last_action": "Filed",
+   "last_action_date": "2026-11-09",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB255",
+   "legiscan_id": 2161928,
+   "change_hash": "4a37dbe20e697e39ae82785147c866b7",
+   "promote": false,
+   "first_seen": "2026-11-30",
+   "sector": "business"
+  },
+  {
+   "id": "us-hb10210-2199",
+   "jurisdiction": "US",
+   "bill": "HB10210",
+   "title": "Doctors Not AI Act of 2026",
+   "session": "119th Congress",
+   "sponsor": "Greg Landsman, Earl Carter and others",
+   "status": "Introduced",
+   "last_action": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Ways and Means, and Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+   "last_action_date": "2026-09-01",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/10210/all-info",
+   "legiscan_id": 2157766,
+   "change_hash": "9afd7879c6d8fb640a5f856ce3e090d3",
+   "promote": false,
+   "first_seen": "2026-11-30",
+   "sector": "business"
+  },
+  {
+   "id": "us-hb10515-2199",
+   "jurisdiction": "US",
+   "bill": "HB10515",
+   "title": "Artificial Intelligence Education and Workforce Readiness Act of 2026",
+   "session": "119th Congress",
+   "sponsor": "Suzanne Bonamici, Ted Lieu and others",
+   "status": "Introduced",
+   "last_action": "Referred to the Committee on Education and Workforce, and in addition to the Committees on Science, Space, and Technology, and Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+   "last_action_date": "2026-09-21",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/10515/all-info",
+   "legiscan_id": 2158730,
+   "change_hash": "db8f4f73da4814d66df63dc2fc144af3",
+   "promote": false,
+   "first_seen": "2026-11-30",
+   "sector": "government"
+  },
+  {
+   "id": "us-hb10841-2199",
+   "jurisdiction": "US",
+   "bill": "HB10841",
+   "title": "Securing Elections From AI Deception Act",
+   "session": "119th Congress",
+   "sponsor": "Shontel Brown, Marilyn Strickland and others",
+   "status": "Introduced",
+   "last_action": "Referred to the House Committee on Energy and Commerce.",
+   "last_action_date": "2026-10-19",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/10841/all-info",
+   "legiscan_id": 2161002,
+   "change_hash": "6e36b4f797d2b33d7cbb2927fffb8321",
+   "promote": false,
+   "first_seen": "2026-11-30",
+   "sector": "business"
+  },
+  {
+   "id": "us-hb4640-2199",
+   "jurisdiction": "US",
+   "bill": "HB4640",
+   "title": "Stop AI Price Gouging and Wage Fixing Act of 2025",
+   "session": "119th Congress",
+   "sponsor": "Greg Casar, Rashida Tlaib and others",
+   "status": "Introduced",
+   "last_action": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on the Judiciary, and Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+   "last_action_date": "2025-07-23",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/4640/all-info",
+   "legiscan_id": 2040352,
+   "change_hash": "9d27eb180cae7374687173884d5dd63c",
+   "promote": false,
+   "first_seen": "2026-11-30",
+   "sector": "business"
+  },
+  {
+   "id": "us-hb5388-2199",
+   "jurisdiction": "US",
+   "bill": "HB5388",
+   "title": "American Artificial Intelligence Leadership and Uniformity Act",
+   "session": "119th Congress",
+   "sponsor": "Michael Baumgartner",
+   "status": "Introduced",
+   "last_action": "Referred to the Subcommittee on Oversight and Investigations.",
+   "last_action_date": "2025-12-19",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/5388/all-info",
+   "legiscan_id": 2044380,
+   "change_hash": "c907c3dd36845784ea22956fa31a208e",
+   "promote": false,
+   "first_seen": "2026-11-30",
+   "sector": "business"
+  },
+  {
+   "id": "us-hb5511-2199",
+   "jurisdiction": "US",
+   "bill": "HB5511",
+   "title": "Algorithmic Accountability Act of 2025",
+   "session": "119th Congress",
+   "sponsor": "Yvette Clarke, Becca Balint and others",
+   "status": "Introduced",
+   "last_action": "Referred to the House Committee on Energy and Commerce.",
+   "last_action_date": "2025-09-19",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/5511/all-info",
+   "legiscan_id": 2044841,
+   "change_hash": "7785047d8de664a3308e2e71648d91f5",
+   "promote": false,
+   "first_seen": "2026-11-30",
+   "sector": "business"
+  },
+  {
+   "id": "us-hb7110-2199",
+   "jurisdiction": "US",
+   "bill": "HB7110",
+   "title": "Eliminating Bias in Algorithmic Systems Act of 2026",
+   "session": "119th Congress",
+   "sponsor": "Summer Lee, Eleanor Norton and others",
+   "status": "Introduced",
+   "last_action": "Referred to the House Committee on Oversight and Government Reform.",
+   "last_action_date": "2026-01-15",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/7110/all-info",
+   "legiscan_id": 2083616,
+   "change_hash": "b6d66bba84c489c53448b37a44b1d47a",
+   "promote": false,
+   "first_seen": "2026-11-30",
+   "sector": "business"
+  },
+  {
+   "id": "us-hb7151-2199",
+   "jurisdiction": "US",
+   "bill": "HB7151",
+   "title": "Artificial Intelligence Public Awareness and Education Campaign Act",
+   "session": "119th Congress",
+   "sponsor": "Nanette Barragan, Jay Obernolte",
+   "status": "Introduced",
+   "last_action": "Referred to the House Committee on Energy and Commerce.",
+   "last_action_date": "2026-01-20",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/7151/all-info",
+   "legiscan_id": 2087701,
+   "change_hash": "a33e4c51d8befeaf26ea37b0c5df3b2e",
+   "promote": false,
+   "first_seen": "2026-11-30",
+   "sector": "government"
+  },
+  {
+   "id": "us-hb7209-2199",
+   "jurisdiction": "US",
+   "bill": "HB7209",
+   "title": "TRAIN Act Transparency and Responsibility for Artificial Intelligence Networks Act",
+   "session": "119th Congress",
+   "sponsor": "Madeleine Dean, Nathaniel Moran and others",
+   "status": "Introduced",
+   "last_action": "Referred to the House Committee on the Judiciary.",
+   "last_action_date": "2026-01-22",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/7209/all-info",
+   "legiscan_id": 2091456,
+   "change_hash": "7085886aaf5b0ed9c76c0f0c32aa44e1",
+   "promote": false,
+   "first_seen": "2026-11-30",
+   "sector": "business"
+  },
+  {
+   "id": "us-hb8382-2199",
+   "jurisdiction": "US",
+   "bill": "HB8382",
+   "title": "To prohibit the manufacture and conveyance of certain products for children that incorporate an artificial intelligence chatbot, and for other purposes.",
+   "session": "119th Congress",
+   "sponsor": "Blake Moore, Valerie Foushee",
+   "status": "Introduced",
+   "last_action": "Sponsor introductory remarks on measure. (CR H3000-3001)",
+   "last_action_date": "2026-04-21",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/8382/all-info",
+   "legiscan_id": 2144345,
+   "change_hash": "d468e734f8238c4b569fba01cb491bb6",
+   "promote": false,
+   "first_seen": "2026-11-30",
+   "sector": "business"
+  },
+  {
+   "id": "us-hb8479-2199",
+   "jurisdiction": "US",
+   "bill": "HB8479",
+   "title": "Protecting Consumers from Deceptive AI Act",
+   "session": "119th Congress",
+   "sponsor": "Valerie Foushee, Don Beyer and others",
+   "status": "Introduced",
+   "last_action": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+   "last_action_date": "2026-04-23",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/8479/all-info",
+   "legiscan_id": 2145605,
+   "change_hash": "cbbbc4075af1ca8b9bfb67729e5912d5",
+   "promote": false,
+   "first_seen": "2026-11-30",
+   "sector": "business"
+  },
+  {
+   "id": "us-hb8516-2199",
+   "jurisdiction": "US",
+   "bill": "HB8516",
+   "title": "American Leadership in AI Act",
+   "session": "119th Congress",
+   "sponsor": "Ted Lieu, Jay Obernolte and others",
+   "status": "Introduced",
+   "last_action": "Referred to the Committee on Science, Space, and Technology, and in addition to the Committees on Energy and Commerce, Agriculture, Oversight and Government Reform, Education and Workforce, the Judiciary, and Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+   "last_action_date": "2026-04-27",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/8516/all-info",
+   "legiscan_id": 2146181,
+   "change_hash": "5178bb9423b2be9059cfd70de7a620f8",
+   "promote": false,
+   "first_seen": "2026-11-30",
+   "sector": "government"
+  },
+  {
+   "id": "us-hb8893-2199",
+   "jurisdiction": "US",
+   "bill": "HB8893",
+   "title": "Protecting Consumers from Deceptive AI Act",
+   "session": "119th Congress",
+   "sponsor": "Valerie Foushee, James Moylan and others",
+   "status": "Introduced",
+   "last_action": "Ordered to be Reported in the Nature of a Substitute (Amended) by the Yeas and Nays: 35 - 0.",
+   "last_action_date": "2026-06-25",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/8893/all-info",
+   "legiscan_id": 2150761,
+   "change_hash": "5c9b2c954c8e4f77922c215ec01d4087",
+   "promote": false,
+   "first_seen": "2026-11-30",
+   "sector": "business"
+  },
+  {
+   "id": "us-hb9125-2199",
+   "jurisdiction": "US",
+   "bill": "HB9125",
+   "title": "Sectoral AI Governance Act of 2026",
+   "session": "119th Congress",
+   "sponsor": "Sara Jacobs, Valerie Foushee and others",
+   "status": "Introduced",
+   "last_action": "Referred to the Committee on the Judiciary, and in addition to the Committee on Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+   "last_action_date": "2026-06-03",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/9125/all-info",
+   "legiscan_id": 2152907,
+   "change_hash": "66f73a156bc17787d1f356d2bf3c62b7",
+   "promote": false,
+   "first_seen": "2026-11-30",
+   "sector": "business"
+  },
+  {
+   "id": "us-hb9922-2199",
+   "jurisdiction": "US",
+   "bill": "HB9922",
+   "title": "AI Transparency in Elections Act of 2026",
+   "session": "119th Congress",
+   "sponsor": "Joseph Morelle, Rick Larsen and others",
+   "status": "Introduced",
+   "last_action": "Referred to the House Committee on House Administration.",
+   "last_action_date": "2026-07-23",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/9922/all-info",
+   "legiscan_id": 2156341,
+   "change_hash": "55fdf0662ccadd0a80362d30d559c71d",
+   "promote": false,
+   "first_seen": "2026-11-30",
+   "sector": "business"
+  },
+  {
+   "id": "us-sb1396-2199",
+   "jurisdiction": "US",
+   "bill": "SB1396",
+   "title": "Content Origin Protection and Integrity from Edited and Deepfaked Media Act of 2025",
+   "session": "119th Congress",
+   "sponsor": "Maria Cantwell, Marsha Blackburn and others",
+   "status": "Introduced",
+   "last_action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+   "last_action_date": "2025-04-09",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1396/all-info",
+   "legiscan_id": 2022504,
+   "change_hash": "a523e0e1ba2a1383cb3c5e95c652bd70",
+   "promote": false,
+   "first_seen": "2026-11-30",
+   "sector": "business"
+  },
+  {
+   "id": "us-sb1699-2199",
+   "jurisdiction": "US",
+   "bill": "SB1699",
+   "title": "Artificial Intelligence Public Awareness and Education Campaign Act",
+   "session": "119th Congress",
+   "sponsor": "Todd Young, Brian Schatz and others",
+   "status": "Introduced",
+   "last_action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+   "last_action_date": "2025-05-08",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1699/all-info",
+   "legiscan_id": 2029917,
+   "change_hash": "8ee720844420c2d55f524da5e3439876",
+   "promote": false,
+   "first_seen": "2026-11-30",
+   "sector": "government"
+  },
+  {
+   "id": "us-sb2164-2199",
+   "jurisdiction": "US",
+   "bill": "SB2164",
+   "title": "Algorithmic Accountability Act of 2025",
+   "session": "119th Congress",
+   "sponsor": "Ron Wyden, Elizabeth Warren and others",
+   "status": "Introduced",
+   "last_action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+   "last_action_date": "2025-06-25",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2164/all-info",
+   "legiscan_id": 2038257,
+   "change_hash": "377a35d2f118de8393b7a4def6351ec5",
+   "promote": false,
+   "first_seen": "2026-11-30",
+   "sector": "business"
+  },
+  {
+   "id": "us-sb2455-2199",
+   "jurisdiction": "US",
+   "bill": "SB2455",
+   "title": "TRAIN Act Transparency and Responsibility for Artificial Intelligence Networks Act",
+   "session": "119th Congress",
+   "sponsor": "Peter Welch, Marsha Blackburn and others",
+   "status": "Introduced",
+   "last_action": "Read twice and referred to the Committee on the Judiciary.",
+   "last_action_date": "2025-07-24",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2455/all-info",
+   "legiscan_id": 2040591,
+   "change_hash": "b3f853d07b639c39c34e5aafa7717758",
+   "promote": false,
+   "first_seen": "2026-11-30",
+   "sector": "business"
+  },
+  {
+   "id": "us-sb2937-2199",
+   "jurisdiction": "US",
+   "bill": "SB2937",
+   "title": "AI LEAD Act Aligning Incentives for Leadership, Excellence, and Advancement in Development Act",
+   "session": "119th Congress",
+   "sponsor": "Richard Durbin, Josh Hawley and others",
+   "status": "Introduced",
+   "last_action": "Read twice and referred to the Committee on the Judiciary. (text: CR S6836-6838)",
+   "last_action_date": "2025-09-29",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2937/all-info",
+   "legiscan_id": 2045357,
+   "change_hash": "171d0a933097699277e8f5f1f413cadf",
+   "promote": false,
+   "first_seen": "2026-11-30",
+   "sector": "business"
+  },
+  {
+   "id": "us-sb3495-2199",
+   "jurisdiction": "US",
+   "bill": "SB3495",
+   "title": "Artificial Intelligence Scam Prevention Act",
+   "session": "119th Congress",
+   "sponsor": "Amy Klobuchar, Shelley Capito",
+   "status": "Introduced",
+   "last_action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+   "last_action_date": "2025-12-16",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3495/all-info",
+   "legiscan_id": 2059425,
+   "change_hash": "d6e02d6eba003d4fc23ce48d2d6a6ea9",
+   "promote": false,
+   "first_seen": "2026-11-30",
+   "sector": "business"
+  },
+  {
+   "id": "us-sb3952-2199",
+   "jurisdiction": "US",
+   "bill": "SB3952",
+   "title": "Future of Artificial Intelligence Innovation Act of 2026",
+   "session": "119th Congress",
+   "sponsor": "Todd Young, Maria Cantwell and others",
+   "status": "Introduced",
+   "last_action": "Star Print ordered on the bill.",
+   "last_action_date": "2026-03-19",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3952/all-info",
+   "legiscan_id": 2126045,
+   "change_hash": "71c6212a42b3b1f872ef08cb4eed0699",
+   "promote": false,
+   "first_seen": "2026-11-30",
+   "sector": "government"
+  },
+  {
+   "id": "us-sb4199-2199",
+   "jurisdiction": "US",
+   "bill": "SB4199",
+   "title": "Youth AI Privacy Act",
+   "session": "119th Congress",
+   "sponsor": "Edward Markey",
+   "status": "Introduced",
+   "last_action": "Committee on Commerce, Science, and Transportation. Ordered to be reported with an amendment in the nature of a substitute favorably.",
+   "last_action_date": "2026-08-05",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4199/all-info",
+   "legiscan_id": 2138581,
+   "change_hash": "41c1c16850773af4bb4f3ebfbfba7544",
+   "promote": false,
+   "first_seen": "2026-11-30",
+   "sector": "business"
+  },
+  {
+   "id": "us-sb4855-2199",
+   "jurisdiction": "US",
+   "bill": "SB4855",
+   "title": "SAFE KIDS Act Safeguarding AI Features to Ensure Kids' Informed Digital Safety Act",
+   "session": "119th Congress",
+   "sponsor": "John Curtis, Adam Schiff",
+   "status": "Introduced",
+   "last_action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+   "last_action_date": "2026-06-23",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4855/all-info",
+   "legiscan_id": 2154766,
+   "change_hash": "a7fa5bb1c571e5bcccf2bbc774b691e0",
+   "promote": false,
+   "first_seen": "2026-11-30",
+   "sector": "business"
+  },
+  {
+   "id": "us-sb4915-2199",
+   "jurisdiction": "US",
+   "bill": "SB4915",
+   "title": "AI Labeling Act of 2026",
+   "session": "119th Congress",
+   "sponsor": "Brian Schatz, John Curtis and others",
+   "status": "Introduced",
+   "last_action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+   "last_action_date": "2026-06-24",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4915/all-info",
+   "legiscan_id": 2154968,
+   "change_hash": "335b39e8dc883f00183ba4ed7d5ba14e",
+   "promote": false,
+   "first_seen": "2026-11-30",
+   "sector": "business"
+  },
+  {
+   "id": "us-sb4916-2199",
+   "jurisdiction": "US",
+   "bill": "SB4916",
+   "title": "Aging with Artificial Intelligence Act of 2026",
+   "session": "119th Congress",
+   "sponsor": "Mark Kelly, Rick Scott and others",
+   "status": "Introduced",
+   "last_action": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+   "last_action_date": "2026-06-24",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4916/all-info",
+   "legiscan_id": 2154985,
+   "change_hash": "d4aaa4f425f1e2fa9931d7283b76b2c1",
+   "promote": false,
+   "first_seen": "2026-11-30",
+   "sector": "government"
+  },
+  {
+   "id": "us-sb5117-2199",
+   "jurisdiction": "US",
+   "bill": "SB5117",
+   "title": "Senior Chatbot Protection Act of 2026",
+   "session": "119th Congress",
+   "sponsor": "Mark Kelly, James Justice",
+   "status": "Introduced",
+   "last_action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+   "last_action_date": "2026-07-23",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5117/all-info",
+   "legiscan_id": 2156437,
+   "change_hash": "569718ef974e006a306f110c1fac81c0",
+   "promote": false,
+   "first_seen": "2026-11-30",
+   "sector": "business"
+  },
+  {
+   "id": "us-sb5345-2199",
+   "jurisdiction": "US",
+   "bill": "SB5345",
+   "title": "A bill to provide for the delivery of artificial intelligence functional bills of materials, and for other purposes.",
+   "session": "119th Congress",
+   "sponsor": "Elissa Slotkin",
+   "status": "Introduced",
+   "last_action": "Read twice and referred to the Committee on Armed Services.",
+   "last_action_date": "2026-08-06",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5345/all-info",
+   "legiscan_id": 2156964,
+   "change_hash": "ca86de5333724e0e8115c5526fa7103c",
+   "promote": false,
+   "first_seen": "2026-11-30",
+   "sector": "business"
+  },
+  {
+   "id": "us-sb5471-2199",
+   "jurisdiction": "US",
+   "bill": "SB5471",
+   "title": "AI Systems Transparency Act",
+   "session": "119th Congress",
+   "sponsor": "Christopher Coons, Katie Boyd Britt and others",
+   "status": "Introduced",
+   "last_action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+   "last_action_date": "2026-09-23",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5471/all-info",
+   "legiscan_id": 2158874,
+   "change_hash": "0fa258bcc771210716ddc45120cc8d58",
+   "promote": false,
+   "first_seen": "2026-11-30",
+   "sector": "business"
+  }
+ ],
+ "changes": [
+  {
+   "date": "2026-12-01",
+   "entry_id": "",
+   "type": "launch",
+   "text": "AI Law Tracker launched with 49 laws, rules, orders and cases."
+  },
+  {
+   "date": "2026-11-24",
+   "entry_id": "ny-s9408a",
+   "type": "development",
+   "text": "New York bans toys with built-in AI companions (S9408-A signed); takes effect February 22, 2027.",
+   "source": "https://legislation.nysenate.gov/pdf/bills/2025/S9408A"
+  },
+  {
+   "date": "2026-11-19",
+   "entry_id": "co-4ccr904-6",
+   "type": "development",
+   "text": "Colorado Attorney General adopts the ADMT and Chatbot Safety Act rules (4 CCR 904-6); final 20 days after publication.",
+   "source": "https://coag.gov/ai/"
+  },
+  {
+   "date": "2026-10-28",
+   "entry_id": "ny-s9051b",
+   "type": "development",
+   "text": "New York limits unsafe AI companion features for minors (S9051-B signed); takes effect January 1, 2027.",
+   "source": "https://legislation.nysenate.gov/pdf/bills/2025/S9051B"
+  },
+  {
+   "date": "2026-10-13",
+   "entry_id": "us-doj-super-intelligence-task-force",
+   "type": "development",
+   "text": "DOJ creates a Super Intelligence Task Force and merges its AI Litigation Task Force into it.",
+   "source": "https://www.justice.gov/opa/media/1470291/dl?inline="
+  },
+  {
+   "date": "2026-09-30",
+   "entry_id": "ca-sb947",
+   "type": "development",
+   "text": "California limits employer use of automated decision systems for discipline and termination (SB 947 signed); operative July 1, 2027.",
+   "source": "https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202520260SB947"
+  },
+  {
+   "date": "2026-09-30",
+   "entry_id": "ca-sb951",
+   "type": "development",
+   "text": "California requires layoff notices to disclose AI-driven job losses (SB 951 signed); effective January 1, 2027.",
+   "source": "https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202520260SB951"
+  },
+  {
+   "date": "2026-09-30",
+   "entry_id": "ca-ab1883",
+   "type": "development",
+   "text": "California bars AI workplace surveillance that reads employees' emotions or collects neural data (AB 1883 signed); effective January 1, 2027.",
+   "source": "https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202520260AB1883"
+  },
+  {
+   "date": "2026-09-30",
+   "entry_id": "ca-ab1979",
+   "type": "development",
+   "text": "California sets rules for AI in clinical care and health chatbots (AB 1979 signed); effective January 1, 2027.",
+   "source": "https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202520260AB1979"
+  },
+  {
+   "date": "2026-09-30",
+   "entry_id": "ca-sb503",
+   "type": "development",
+   "text": "California requires bias safeguards for AI clinical decision support tools (SB 503 signed); effective January 1, 2027.",
+   "source": "https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202520260SB503"
+  },
+  {
+   "date": "2026-09-10",
+   "entry_id": "ca-sb1119",
+   "type": "development",
+   "text": "California adopts Adam's Law on companion chatbots and children (SB 1119 signed); effective January 1, 2027.",
+   "source": "https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202520260SB1119"
+  }
+ ]
+}
