@@ -2,7 +2,7 @@
  "name": "AI Law Tracker",
  "publisher": "Hoog Law, LLC",
  "url": "https://hooglaw.com/ai-compliance/ai-law-tracker.html",
- "as_of": "2026-12-11",
+ "as_of": "2026-12-14",
  "about": "This tracker follows AI laws, rules, executive actions, court cases and pending bills in Colorado, at the federal level, and in California, Connecticut, Illinois, New York, Texas and Utah: the jurisdictions most active on AI and most relevant to Colorado businesses. It is not a complete list of every AI-related law. We plan to add more states over time, so check back.",
  "notes": [
   "General information only. This tracker is general information about the law. It is not legal advice and is not a substitute for advice about your situation. Reading this page, downloading the data, or subscribing to updates does not create an attorney-client relationship with Hoog Law or Michael Hoog. An attorney-client relationship is formed only by a signed engagement agreement.",
@@ -185,10 +185,10 @@
    },
    "effective": [
     {
-     "date": null,
+     "date": "2027-01-14",
      "scope": "The rules",
-     "clause": "C.R.S. § 24-4-103(5)",
-     "quote": "the rules will become final twenty days after publication (AG rulemaking page)"
+     "clause": "Secretary of State eDocket, tracking no. 2026-00360",
+     "quote": "Effective Date 01/14/2027"
     }
    ],
    "subjects": [
@@ -202,7 +202,7 @@
     "deployer",
     "operator"
    ],
-   "summary": "The Attorney General's rules implementing the ADMT Act and the Chatbot Safety Act. Adopted November 19, 2026; they become final 20 days after publication, once the Attorney General's formal opinion issues and the rules are filed with the Secretary of State.",
+   "summary": "The Attorney General's rules implementing the ADMT Act and the Chatbot Safety Act. Adopted November 19, 2026, and filed after the Attorney General's December 9 opinion; set for publication in the Colorado Register December 25, 2026, and effective January 14, 2027.",
    "sources": [
     {
      "label": "AG rulemaking page (adoption and next steps)",
@@ -215,9 +215,9 @@
      "url": "https://coag.gov/app/uploads/2026/11/November_18_Final_Double_Redline.docx"
     },
     {
-     "label": "Code of Colorado Regulations, Dept. of Law 904 list (904-6 not yet listed)",
+     "label": "Secretary of State eDocket 2026-00360 (opinion, publication and effective dates)",
      "kind": "register",
-     "url": "https://www.sos.state.co.us/CCR/NumericalCCRDocList.do?deptID=11&deptName=900%20Department%20of%20Law&agencyID=11&agencyName=904%20Attorney%20General-Consumer%20Protection%20Section"
+     "url": "https://www.sos.state.co.us/CCR/eDocketDetails.do?trackingNum=2026-00360"
     }
    ],
    "relations": {
@@ -226,7 +226,7 @@
      "co-hb26-1263"
     ]
    },
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-17",
    "enforcement": {
     "government": "yes",
     "government_by": "Attorney General",
@@ -4362,6 +4362,13 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-09",
+   "entry_id": "co-4ccr904-6",
+   "type": "development",
+   "text": "Colorado's ADMT and Chatbot Safety Act rules (4 CCR 904-6) are filed after the Attorney General's opinion; publication is set for December 25, 2026, and the rules take effect January 14, 2027.",
+   "source": "https://www.sos.state.co.us/CCR/eDocketDetails.do?trackingNum=2026-00360"
+  },
   {
    "date": "2026-12-01",
    "entry_id": "",

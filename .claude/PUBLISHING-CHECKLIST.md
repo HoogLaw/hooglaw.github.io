@@ -8,7 +8,9 @@ a link. Removing the `noindex` is the act of publishing.
 
 | Publish date | File | Headline |
 |---|---|---|
-| December 1, 2026 | `insights/business-succession.html` | Business Succession: The Thing Most Owners Never Plan For |
+| (empty) | | |
+
+Published December 17, 2026: `insights/business-succession.html` (sitemap, Insights card, llms.txt, related link from llc-death).
 
 Published October 30, 2026 (November slot): `ai-compliance/colorado-ai-law-enforcement-stay-final-rules.html`,
 listed on the AI hub and the Insights index. Business succession moved to December.
