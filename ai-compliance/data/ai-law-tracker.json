@@ -3644,7 +3644,7 @@
    "change_hash": "d3a9ac2e0a99cf06896ae373648692c0",
    "promote": false,
    "first_seen": "2026-12-11",
-   "sector": "business"
+   "sector": "government"
   },
   {
    "id": "ca-ab21-2290",
@@ -3712,7 +3712,7 @@
    "change_hash": "5340f64beeefffd3e0310e116746b7f5",
    "promote": false,
    "first_seen": "2026-12-14",
-   "sector": "business"
+   "sector": "government"
   },
   {
    "id": "ca-ab98-2290",
@@ -6636,7 +6636,7 @@
    "change_hash": "938c1aa0b0fa230f777c11f20e82b918",
    "promote": false,
    "first_seen": "2026-12-11",
-   "sector": "business"
+   "sector": "government"
   },
   {
    "id": "tx-sb594-2278",
@@ -7180,7 +7180,7 @@
    "change_hash": "a7ff17913cf774ea8eea508f1c81112e",
    "promote": false,
    "first_seen": "2026-12-11",
-   "sector": "business"
+   "sector": "government"
   },
   {
    "id": "ut-hb0132-2263",
@@ -7197,7 +7197,7 @@
    "change_hash": "5f3a524157eb2e7c57df008421c718f0",
    "promote": false,
    "first_seen": "2026-12-21",
-   "sector": "business"
+   "sector": "government"
   },
   {
    "id": "va-hb1566-2270",
