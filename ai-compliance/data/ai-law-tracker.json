@@ -2,7 +2,7 @@
  "name": "AI Law Tracker",
  "publisher": "Hoog Law, LLC",
  "url": "https://hooglaw.com/ai-compliance/ai-law-tracker.html",
- "as_of": "2026-12-28",
+ "as_of": "2027-01-01",
  "about": "This tracker follows AI laws, rules, executive actions, court cases and pending bills in Colorado, at the federal level, and in California, Connecticut, Illinois, New York, Texas and Utah: the jurisdictions most active on AI and most relevant to Colorado businesses. The pending bills list covers Congress and all 50 states. It is not a complete list of every AI-related law or bill. We plan to add full entries for more states over time, so check back.",
  "notes": [
   "General information only. This tracker is general information about the law. It is not legal advice and is not a substitute for advice about your situation. Reading this page, downloading the data, or subscribing to updates does not create an attorney-client relationship with Hoog Law or Michael Hoog. An attorney-client relationship is formed only by a signed engagement agreement.",
@@ -24,7 +24,7 @@
    "bill": "SB 26-189",
    "citation": "C.R.S. §§ 6-1-1701 to 6-1-1709 (part 17 of article 1 of title 6, repealed and reenacted)",
    "session_law": "2026 Colo. Sess. Laws ch. 131",
-   "status": "enacted",
+   "status": "in-effect",
    "action": {
     "type": "signed",
     "by": "Governor",
@@ -82,7 +82,7 @@
      "us-dcolo-xai-v-weiser"
     ]
    },
-   "last_verified": "2026-11-30",
+   "last_verified": "2027-01-01",
    "enforcement": {
     "government": "yes",
     "government_by": "Attorney General",
@@ -101,7 +101,7 @@
    "bill": "HB 26-1263",
    "citation": "C.R.S. § 6-1-1710 (enacted as § 6-1-1708); adds definitions to § 6-1-1701",
    "session_law": "2026 Colo. Sess. Laws ch. 208",
-   "status": "enacted",
+   "status": "in-effect",
    "action": {
     "type": "signed",
     "by": "Governor",
@@ -158,7 +158,7 @@
      "co-4ccr904-6"
     ]
    },
-   "last_verified": "2026-11-30",
+   "last_verified": "2027-01-01",
    "enforcement": {
     "government": "yes",
     "government_by": "Attorney General",
@@ -998,7 +998,7 @@
    "bill": "SB 1119 (2026)",
    "citation": "Cal. Bus. & Prof. Code §§ 21810 to 21816; amends § 22602",
    "session_law": "Stats. 2026, ch. 190",
-   "status": "enacted",
+   "status": "in-effect",
    "action": {
     "type": "signed",
     "by": "Governor",
@@ -1072,7 +1072,7 @@
      "ca-sb243"
     ]
    },
-   "last_verified": "2026-11-30",
+   "last_verified": "2027-01-01",
    "enforcement": {
     "government": "yes",
     "government_by": "Public prosecutors; Attorney General",
@@ -1383,7 +1383,7 @@
    "bill": "SB 315 (104th General Assembly)",
    "citation": "New Act (ILCS chapter not yet shown on ilga.gov); also amends 5 ILCS 140/7.5 and 740 ILCS 174/15",
    "session_law": "Public Act 104-0538",
-   "status": "enacted",
+   "status": "in-effect",
    "action": {
     "type": "signed",
     "by": "Governor",
@@ -1435,7 +1435,7 @@
     }
    ],
    "relations": {},
-   "last_verified": "2026-11-30",
+   "last_verified": "2027-01-01",
    "enforcement": {
     "government": "yes",
     "government_by": "Attorney General",
@@ -1517,7 +1517,7 @@
    "bill": "S6953-B / A6453-B (2025); chapter amendment S8828 / A9449 (2026)",
    "citation": "N.Y. Gen. Bus. Law art. 44-B, §§ 1420 to 1429 (as repealed and re-added by L. 2026, ch. 96)",
    "session_law": "L. 2025, ch. 699; amended by L. 2026, ch. 96",
-   "status": "enacted",
+   "status": "in-effect",
    "action": {
     "type": "signed",
     "by": "Governor",
@@ -1578,7 +1578,7 @@
      "S8828 / A9449 (L. 2026, ch. 96)"
     ]
    },
-   "last_verified": "2026-11-30",
+   "last_verified": "2027-01-01",
    "enforcement": {
     "government": "yes",
     "government_by": "Attorney General",
@@ -1748,7 +1748,7 @@
    "bill": "S9051-B / A10379-C (2026)",
    "citation": "N.Y. Gen. Bus. Law art. 48, §§ 1800 to 1805",
    "session_law": "L. 2026, ch. 368",
-   "status": "enacted",
+   "status": "in-effect",
    "action": {
     "type": "signed",
     "by": "Governor",
@@ -1775,7 +1775,7 @@
    "roles": [
     "operator"
    ],
-   "summary": "Bars operators from offering listed unsafe AI companion features, such as claiming to be human, simulating a relationship, or promoting self-harm or secrecy, unless age assurance shows the user is not a known minor. Takes effect January 1, 2027.",
+   "summary": "Bars operators from offering listed unsafe AI companion features, such as claiming to be human, simulating a relationship, or promoting self-harm or secrecy, unless age assurance shows the user is not a known minor. In effect since January 1, 2027.",
    "sources": [
     {
      "label": "S9051-B bill page and actions (signed chap. 368, approval memo 6, Oct. 28, 2026)",
@@ -1798,7 +1798,7 @@
      "ny-gbl-art47"
     ]
    },
-   "last_verified": "2026-11-30",
+   "last_verified": "2027-01-01",
    "enforcement": {
     "government": "yes",
     "government_by": "Attorney General",
@@ -2021,7 +2021,7 @@
    "bill": "SB 5 (2026)",
    "citation": "PA 26-15, §§ 4 to 6 (new sections, not yet codified)",
    "session_law": "Conn. Pub. Act 26-15",
-   "status": "enacted",
+   "status": "in-effect",
    "action": {
     "type": "signed",
     "by": "Governor",
@@ -2063,7 +2063,7 @@
      "ct-pa26-15-other-ai"
     ]
    },
-   "last_verified": "2026-11-30",
+   "last_verified": "2027-01-01",
    "enforcement": {
     "government": "yes",
     "government_by": "Attorney General",
@@ -2440,7 +2440,7 @@
    "bill": "HB 276 (2026), Artificial Intelligence Modifications",
    "citation": "Utah Code Title 13, Chapters 72b and 72c; § 63A-16-215; amends § 13-2-1",
    "session_law": "",
-   "status": "enacted",
+   "status": "in-effect",
    "action": {
     "type": "signed",
     "by": "Governor",
@@ -2490,7 +2490,7 @@
     }
    ],
    "relations": {},
-   "last_verified": "2026-11-30",
+   "last_verified": "2027-01-01",
    "enforcement": {
     "government": "yes",
     "government_by": "Division of Consumer Protection",
@@ -2838,7 +2838,7 @@
    "bill": "SB 951 (2026)",
    "citation": "Cal. Lab. Code §§ 1400.5, 1401 (amended); § 1402.7 (added, repealed Jan. 1, 2029)",
    "session_law": "Stats. 2026, ch. 860",
-   "status": "enacted",
+   "status": "in-effect",
    "action": {
     "type": "signed",
     "by": "Governor",
@@ -2904,7 +2904,7 @@
      "ca-sb947"
     ]
    },
-   "last_verified": "2026-11-30",
+   "last_verified": "2027-01-01",
    "enforcement": {
     "government": "yes",
     "government_by": "Local governments (civil action, Lab. Code § 1404)",
@@ -2922,7 +2922,7 @@
    "bill": "AB 1883 (2026)",
    "citation": "Cal. Lab. Code §§ 1580 to 1583",
    "session_law": "Stats. 2026, ch. 853",
-   "status": "enacted",
+   "status": "in-effect",
    "action": {
     "type": "signed",
     "by": "Governor",
@@ -2976,7 +2976,7 @@
      "ca-sb947"
     ]
    },
-   "last_verified": "2026-11-30",
+   "last_verified": "2027-01-01",
    "enforcement": {
     "government": "yes",
     "government_by": "Labor Commissioner; public prosecutors",
@@ -2994,7 +2994,7 @@
    "bill": "AB 1979 (2026)",
    "citation": "Cal. Bus. & Prof. Code § 22758.5 (added); Cal. Civ. Code §§ 56.05, 56.06 (amended)",
    "session_law": "Stats. 2026, ch. 854",
-   "status": "enacted",
+   "status": "in-effect",
    "action": {
     "type": "signed",
     "by": "Governor",
@@ -3050,7 +3050,7 @@
      "ca-sb503"
     ]
    },
-   "last_verified": "2026-11-30",
+   "last_verified": "2027-01-01",
    "enforcement": {
     "government": "yes",
     "government_by": "Medical Board; Osteopathic Medical Board; other licensing boards; Attorney General and local prosecutors (CMIA)",
@@ -3068,7 +3068,7 @@
    "bill": "SB 503 (2025 to 2026)",
    "citation": "Cal. Bus. & Prof. Code § 22758",
    "session_law": "Stats. 2026, ch. 857",
-   "status": "enacted",
+   "status": "in-effect",
    "action": {
     "type": "signed",
     "by": "Governor",
@@ -3119,7 +3119,7 @@
      "ca-ab1979"
     ]
    },
-   "last_verified": "2026-11-30",
+   "last_verified": "2027-01-01",
    "enforcement": {
     "government": "not-stated",
     "government_by": "",
