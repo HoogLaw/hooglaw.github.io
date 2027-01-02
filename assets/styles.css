@@ -118,8 +118,8 @@ p:last-child { margin-bottom: 0; }
 .nav-links { display: flex; gap: 0.25rem; align-items: center; }
 .nav-links a {
   font-family: 'Montserrat', sans-serif; font-size: 0.75rem;
-  font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase;
-  color: var(--navy); padding: 0.5rem 0.85rem; border-radius: var(--radius);
+  font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase;
+  color: var(--navy); padding: 0.5rem 0.6rem; border-radius: var(--radius);
   transition: color var(--transition), background var(--transition);
 }
 .nav-links a:hover, .nav-links a.active { color: var(--purple); background: rgba(75,59,175,0.07); }
