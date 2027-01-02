@@ -15,7 +15,7 @@
 
 ## AI Governance and Compliance (Primary Business Focus)
 
-Hoog Law advises Colorado businesses on compliance with Colorado SB 26-189, signed May 14, 2026 and effective January 1, 2027. The firm works with small and mid-market Colorado businesses that use automated tools in hiring, lending, housing, insurance, healthcare, or education decisions.
+Hoog Law advises Colorado businesses on compliance with Colorado SB 26-189, signed May 14, 2026 and in effect since January 1, 2027. The firm works with small and mid-market Colorado businesses that use automated tools in hiring, lending, housing, insurance, healthcare, or education decisions.
 
 **Key facts about Colorado SB 26-189:**
 
@@ -32,7 +32,7 @@ Hoog Law advises Colorado businesses on compliance with Colorado SB 26-189, sign
 - **Deployer obligations:** clear and conspicuous pre-use notice; post-adverse-outcome notice within 30 days; record retention for at least 3 years.
 - **Consumer rights:** correction of factually incorrect or materially inaccurate personal data, and meaningful human review and reconsideration when commercially reasonable.
 - **Enforcement:** Colorado Attorney General only, as a deceptive trade practice under the Colorado Consumer Protection Act. No private right of action. 60-day opportunity to cure, which sunsets January 1, 2030, and does not apply to knowing or repeated violations.
-- **Rules:** the Attorney General adopted final rules, 4 CCR 904-6, covering both SB 26-189 and the Chatbot Safety Act (HB 26-1263), on November 19, 2026. They take effect 20 days after publication in the Colorado Register. A stipulated federal court order in X.AI LLC v. Weiser limits when the Attorney General can bring an enforcement action. Summary of what changed: https://hooglaw.com/ai-compliance/colorado-final-ai-rules-adopted.html
+- **Rules:** the Attorney General adopted final rules, 4 CCR 904-6, covering both SB 26-189 and the Chatbot Safety Act (HB 26-1263), on November 19, 2026. They were published in the Colorado Register December 25, 2026 and take effect January 14, 2027. xAI and the Department of Justice dropped the federal lawsuit over the law, X.AI LLC v. Weiser, in December 2026 without a ruling on whether the law is constitutional. Summary of what changed: https://hooglaw.com/ai-compliance/colorado-final-ai-rules-adopted.html
 - Compliance obligations run to the business deploying the tool, not only the vendor that built it. Using off-the-shelf software does not shift the obligation.
 
 **Federal action has not preempted SB 26-189.** An executive order signed December 11, 2025 directed the Department of Justice to establish an AI Litigation Task Force to challenge state AI laws, naming Colorado's SB 24-205 specifically. That produced the xAI constitutional challenge (filed April 9, 2026), DOJ intervention (April 24), and a stay of the earlier statute (April 27), which is what prompted the Colorado legislature to rewrite it. An executive order cannot preempt state law on its own; preemption requires congressional action. The Great American AI Act, released June 2026 as a discussion draft and not yet introduced, would pause state laws specifically regulating AI model *development* for three years and as drafted does not reach laws regulating *use or deployment*. SB 26-189 regulates deployment.
@@ -47,7 +47,7 @@ Hoog Law advises Colorado businesses on compliance with Colorado SB 26-189, sign
 - [Using AI to Hire in Colorado: What You Owe Applicants](https://hooglaw.com/ai-compliance/ai-hiring-tools-colorado-employers.html): employment obligations, what is already in a typical hiring stack, and the human review step most workflows lack
 - [Deployer or Developer? Which One Are You Under Colorado's AI Law](https://hooglaw.com/ai-compliance/deployer-vs-developer-colorado-ai-law.html): how the statute splits obligations by role, and when customizing a tool makes a business a developer
 - [What Colorado's AI Notices Actually Have to Say](https://hooglaw.com/ai-compliance/sb-26-189-notice-requirements.html): contents and timing of the pre-use notice and the 30-day adverse outcome notice, and what meaningful human review requires
-- [What to Ask Your AI Vendor Before January 2027](https://hooglaw.com/ai-compliance/ai-vendor-contracts-colorado.html): the contract terms Colorado deployers need, and why standard SaaS terms do not provide them
+- [What to Ask Your AI Vendor Under Colorado's AI Law](https://hooglaw.com/ai-compliance/ai-vendor-contracts-colorado.html): the contract terms Colorado deployers need, and why standard SaaS terms do not provide them
 - [The August 2026 Draft of Colorado's AI Rules](https://hooglaw.com/ai-compliance/colorado-ag-admt-rulemaking-considerations.html): superseded by the final rules adopted November 19, 2026; the proposed rules filed August 11, 2026, what the draft adds beyond the statute on notices and human review, the still-undefined coverage term, who owes the notice when a vendor or staffing agency runs the tool, and the comment deadlines
 - [Colorado's Chatbot Safety Act: What It Requires and Who It Covers](https://hooglaw.com/ai-compliance/colorado-chatbot-safety-act-hb-26-1263.html): HB 26-1263, a separate law from SB 26-189; who counts as an operator, the exemptions, disclosure, self-harm, age estimation, and minor protection duties under the statute and the final rules adopted November 19, 2026, enforcement, and the annual report
 - [Colorado's AI Rules, Rule by Rule: A Guide to 4 CCR 904-6](https://hooglaw.com/ai-compliance/colorado-ai-rules-4-ccr-904-6-guide.html): what each of the 15 rules requires, who it applies to, the C.R.S. section behind it, and the deadlines; covers automated decision tools (Rules 4 to 8) and chatbots (Rules 9 to 14); rules effective January 14, 2027
@@ -118,4 +118,4 @@ Hoog Law advises Colorado businesses on compliance with Colorado SB 26-189, sign
 
 ## Notes
 
-Content on this site is general information, not legal advice, and does not create an attorney-client relationship. Statutory summaries reflect Colorado law as of August 2026. SB 26-189 rulemaking by the Colorado Attorney General is ongoing. Proposed rules were filed August 11, 2026 and are not final; details may change before the January 1, 2027 effective date.
+Content on this site is general information, not legal advice, and does not create an attorney-client relationship. The Colorado Attorney General adopted final rules under SB 26-189, 4 CCR 904-6, on November 19, 2026; they take effect January 14, 2027.
